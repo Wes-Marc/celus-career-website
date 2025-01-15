@@ -1,0 +1,48 @@
+:root {
+    /*  
+###### COLORS ######
+*/
+    /* Blue */
+    --blue-100: #deedff;
+    --blue-200: #0286f5;
+    --blue-400: #0053aa;
+    --blue-brand: #004c97;
+    --blue-600: #073b73;
+    --blue-900: #172335;
+
+    /* Green */
+    --green-100: #c7fff5;
+    --green-300: #04c8b6;
+    --green-400: #00a195;
+    --green-brand: #05837b;
+    --green-600: #096661;
+
+    /* Gray */
+    --gray-50: #eff4f8;
+    --gray-100: #e4e7e9;
+    --gray-150: #d0d8e0;
+    --gray-200: #ccd1d5;
+    --gray-300: #a8b0b8;
+    --gray-500: #656769;
+    --gray-600: #5a626d;
+    --gray-800: #28292b;
+    --gray-900: #232529;
+    --gray-950: #191a1a;
+
+    /* Common */
+    --white: #ffffff;
+    --black: #000000;
+
+    /* 
+###### SPACING ######
+*/
+    --vertical-space-sm: 4.5rem; /* 72 */
+    --vertical-space-md: 7.5rem; /* 120 */
+    --vertical-space-lg: 18rem; /* 288 */
+
+    /* 
+####### CONTAINERS ######
+*/
+    --text-size-md: 64.25rem; /* 1028 */
+    --text-size-lg: 69.25rem; /* 1108 */
+}

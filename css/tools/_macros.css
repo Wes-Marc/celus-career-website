@@ -5,6 +5,7 @@
 {## Table of contents:
 
   1. Color Field CSS Mapper
+  2. Convert px to rem values
 
 ##}
 
@@ -43,4 +44,12 @@ Example:
 
   rgba({{ colorhex }}, {{ coloropacity }})
 
+{% endmacro %}
+
+{#############################################################################}
+{########################   Convert px to rem values   #######################}
+{#############################################################################}
+
+{% macro px_to_rem(value) %}
+  {{ (value / body_font.size) }}rem
 {% endmacro %}
