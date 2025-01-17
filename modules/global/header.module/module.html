@@ -1,0 +1,65 @@
+<header class="header">
+    <a href="#main-content" class="header__skip">Skip to content</a>
+
+    <div class="header__wrapper content-wrapper">
+        <span class="header__logo-wrapper">
+            <a href="https://{{ content.resolvedDomain }}" class="header__homepage-link">
+				<img class="header__logo" src="{{ brand_settings.logos[0].src }}" alt="{{ brand_settings.logos[0].alt }}">
+            </a>
+        </span>
+        <nav id="main-navigation" class="navigation" aria-label="Main navigation">
+            <ul class="navigation__container">
+                {% for item in module.navigation %}
+                    <li class="navigation__item {{ item.add_submenu ? 'has-subnavigation' : '' }}">
+                        <a
+                            href="{{ item.add_link ? item.nav_link.url.href : '#fixedMenu' }}"
+                            class="navigation__link"
+                            {{ item.add_submenu ? 'aria-expanded="false"' : '' }}
+                        >
+                            {{ item.nav_name }}
+                        </a>
+                        {% if item.add_submenu %}
+                            <span class="subnavigation__icon">
+                                <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_26_81)"><path d="M6 3.5L11 8.5L6 13.5" stroke="#172335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><defs><clipPath id="clip0_26_81"><rect width="16" height="16" fill="white" transform="translate(0 0.5)"/></clipPath></defs></svg>
+                            </span>    
+
+                            <div class="subnavigation__container">
+                                <ul class="subnavigation">
+                                    {% for subItem in item.submenu %}
+                                        <li class="navigation__item">
+                                            <a href="{{ subItem.submenu_link.url.href }}" class="subnavigation__link">{{ subItem.submenu_name }}</a>
+                                        </li>
+                                    {% endfor %}
+                                </ul>
+                            </div>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+            {# Show only on mobile #}
+            <div id="header__mobile-cta" class="header__cta-mobile">
+                {{ cta(module.header_ctas.mobile_cta.button) }}
+            </div>
+        </nav>
+
+        {# ======== Cta & Hamburger ======== #}
+            <div class="header__buttons-wrapper">
+                <div class="header__ctas">
+                    <div class="header__cta-desktop">
+                        {{ cta(module.header_ctas.desktop_cta.button) }}
+                    </div>
+                </div>
+                <button
+                    class="hamburger-btn"
+                    aria-haspopup="true"
+                    aria-controls="main-navigation"
+                    aria-expanded="false"
+                >
+                    <span class="hamburger-btn__line-top"></span>
+                    <span class="hamburger-btn__line-middle hamburger-btn__line--small"></span>
+                    <span class="hamburger-btn__line-bottom"></span>
+                </button>
+            </div>
+        {# ======== Cta & Hamburger ======== #}
+    </div>
+</header>
