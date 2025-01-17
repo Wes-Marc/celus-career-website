@@ -38,7 +38,7 @@
             </ul>
             {# Show only on mobile #}
             <div id="header__mobile-cta" class="header__cta-mobile">
-                {{ cta(module.header_ctas.mobile_cta.button) }}
+                {% cta "my_cta" label="Select a CTA", guid="{{ module.header_ctas.mobile_cta.button }}" %}
             </div>
         </nav>
 
@@ -46,7 +46,7 @@
             <div class="header__buttons-wrapper">
                 <div class="header__ctas">
                     <div class="header__cta-desktop">
-                        {{ cta(module.header_ctas.desktop_cta.button) }}
+                        {% cta "my_cta" label="Select a CTA", guid="{{ module.header_ctas.desktop_cta.button }}" %}
                     </div>
                 </div>
                 <button
