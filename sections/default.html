@@ -1,0 +1,46 @@
+<!--
+  templateType: section
+  label: Default
+  isAvailableForNewContent: true
+  screenshotPath: "../images/section-previews/default-section.png"
+  description: "Default drag and drop section with no paddings"
+-->
+{% dnd_section
+  padding={
+    'top': 0,
+    'right': 0,
+    'bottom': 0,
+    'left': 0
+  },
+  full_width=true
+%}
+  {% dnd_column
+    padding={
+      'top': 0,
+      'right': 0,
+      'bottom': 0,
+      'left': 0
+    }
+  %}
+    {% dnd_row 
+      padding={
+        'top': 0,
+        'right': 0,
+        'bottom': 0,
+        'left': 0
+      } 
+    %}
+      {% dnd_column 
+        padding={
+          'top': 0,
+          'right': 0,
+          'bottom': 0,
+          'left': 0
+        }
+        width=12
+      %}
+        {# Empty module space #}
+      {% end_dnd_column %}
+    {% end_dnd_row %}
+  {% end_dnd_column %}
+{% end_dnd_section %}
