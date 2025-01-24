@@ -1,0 +1,199 @@
+[
+    {
+        "name": "theme",
+        "label": "Theme",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "filled",
+                "label": "Blue",
+                "display": "toggle",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "display_width": "half_width",
+                "default": false
+            },
+            {
+                "name": "inverted",
+                "label": "Invert",
+                "display": "toggle",
+                "display_width": "half_width",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            },
+            {
+                "name": "add_accent_icon",
+                "label": "Add section icon",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            },
+            {
+                "name": "accent_icon",
+                "label": "Choose a section icon",
+                "required": false,
+                "locked": false,
+                "display": "radio",
+                "inline_help_text": "",
+                "help_text": "",
+                "choices": [
+                    ["lines_1", "Icon 1"],
+                    ["lines_2", "Icon 2"]
+                ],
+                "type": "choice",
+                "placeholder": "",
+                "visibility": {
+                    "controlling_field_path": "theme.add_accent_icon",
+                    "controlling_value_regex": "true",
+                    "operator": "EQUAL"
+                },
+                "default": "lines_1"
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "content",
+        "label": "Content",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "title",
+                "label": "Title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "Be A Part Of Celus"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "required": false,
+                "locked": false,
+                "type": "richtext",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "<p>Become part of a dynamic team where innovation, passion, and collaboration drive everything we do. At <a href='https://www.celus.io'>CELUS</a>, you’ll work in a supportive, fast-paced environment that values your unique insights and empowers you to make an impact. Join us on an exciting journey where your career growth, ideas, and contributions truly matter.</p>"
+            },
+            {
+                "name": "cta",
+                "label": "CTA",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "type": "cta",
+                "default": null
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "media",
+        "label": "Media",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "use_map",
+                "label": "Add Map",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "Check this box if the image should be the Celus location map",
+                "help_text": "",
+                "default": false
+            },
+            {
+                "name": "portrait",
+                "label": "Portrait",
+                "display": "toggle",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "visibility": {
+                    "controlling_field_path": "media.use_map",
+                    "controlling_value_regex": "false",
+                    "operator": "EQUAL"
+                },
+                "default": false
+            },
+            {
+                "name": "position",
+                "label": "Image position",
+                "required": false,
+                "locked": false,
+                "display": "select",
+                "inline_help_text": "",
+                "help_text": "",
+                "choices": [
+                    ["hero__image--left", "Left"],
+                    ["hero__image--center", "Center"],
+                    ["hero__image--right", "Right"]
+                ],
+                "type": "choice",
+                "placeholder": "",
+                "visibility": {
+                    "controlling_field_path": "media.portrait",
+                    "controlling_value_regex": "true",
+                    "operator": "EQUAL"
+                },
+                "default": "hero__image--center"
+            },
+            {
+                "name": "img",
+                "label": "Image",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "responsive": false,
+                "resizable": false,
+                "show_loading": false,
+                "type": "image",
+                "visibility": {
+                    "controlling_field_path": "media.use_map",
+                    "controlling_value_regex": "false",
+                    "operator": "EQUAL"
+                },
+                "default": {
+                    "size_type": "auto",
+                    "src": "../../images/grayscale-mountain.png",
+                    "alt": null,
+                    "loading": "disabled"
+                }
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    }
+]

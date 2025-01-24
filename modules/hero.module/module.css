@@ -1,0 +1,213 @@
+.hero {
+    background: var(--white);
+    border-radius: 0 0 1.25rem 1.25rem;
+    position: relative;
+    overflow: hidden;
+}
+@media screen and (min-width: 1023px) {
+    .hero {
+        border-radius: 0 0 2.5rem 2.5rem;
+    }
+}
+
+.hero__main-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: "title" "description" "cta" "image";
+    justify-content: center;
+    padding-block: 2rem 1.25rem;
+    position: relative;
+    z-index: 1;
+}
+@media screen and (min-width: 1023px) {
+    .hero__main-wrapper {
+        grid-template-columns: 2fr 1fr;
+        grid-template-rows: auto auto auto;
+        grid-template-areas: "title title" "description image" "cta image";
+        column-gap: 3rem;
+        padding-block: 6rem 8rem;
+    }
+}
+
+.hero__title {
+    grid-area: title;
+    margin-block-end: 1.5rem;
+    text-align: center;
+}
+@media screen and (min-width: 1023px) {
+    .hero__title {
+        margin-block-end: 7rem;
+    }
+}
+
+.hero__description {
+    grid-area: description;
+    text-align: center;
+}
+@media screen and (min-width: 1023px) {
+    .hero__description {
+        max-width: 35.375rem; /* 566px */
+        text-align: left;
+    }
+}
+
+.hero__description p {
+    margin: 0;
+}
+
+.hero__description a {
+    font-weight: 700;
+}
+
+.hero .hero__description a:hover,
+.hero .hero__description a:focus {
+    color: var(--blue-200);
+}
+
+.hero__cta {
+    grid-area: cta;
+    margin-block: 2.5rem;
+    text-align: center;
+}
+@media screen and (min-width: 1023px) {
+    .hero__cta {
+        margin-block: 2.5rem 0;
+        max-width: 35.375rem; /* 566px */
+        text-align: right;
+    }
+}
+
+.hero__img-wrapper {
+    aspect-ratio: 3/2;
+    background: var(--white);
+    border-radius: 0.75rem;
+    border: 0.375rem solid var(--white);
+    box-shadow: 0 0.7525rem 1rem rgba(0, 0, 0, 0.08);
+    grid-area: image;
+    line-height: 0;
+    width: 100%;
+}
+@media screen and (min-width: 1023px) {
+    .hero__img-wrapper {
+        transform: rotate(-6deg);
+    }
+
+    /* Helper Theme class */
+    .hero__img-wrapper--portrait {
+        aspect-ratio: 4/5;
+        justify-self: center;
+        max-height: 21.875rem; /* 350px */
+        width: auto;
+    }
+}
+
+.hero__image {
+    border-radius: 0.75rem;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+@media screen and (min-width: 1023px) {
+    /* Helper Theme Class */
+    .hero__image--left {
+        object-position: left;
+    }
+
+    .hero__image--center {
+        object-position: center;
+    }
+
+    .hero__image--right {
+        object-position: right;
+    }
+}
+
+.accent_wrapper {
+    display: none;
+}
+@media screen and (min-width: 1023px) {
+    .accent_wrapper {
+        bottom: 0;
+        content: "";
+        display: block;
+        left: 0;
+        line-height: 0;
+        position: absolute;
+        max-height: 19.5rem;
+    }
+}
+@media screen and (min-width: 1439px) {
+    .accent_wrapper {
+        max-height: none;
+    }
+}
+
+/* #region Module Theme */
+.hero--filled {
+    background: var(--blue-300);
+}
+
+.hero--filled .hero__title,
+.hero--filled .hero__description {
+    color: var(--white);
+}
+
+.hero--filled .hero__description a {
+    color: var(--white);
+}
+
+/* This theme config only applies to desktop view */
+@media screen and (min-width: 1023px) {
+    .hero--inverted .hero__description,
+    .hero--inverted .hero__cta {
+        max-width: 39.75rem; /* 636px */
+    }
+
+    .hero--inverted .hero__cta {
+        text-align: left;
+    }
+
+    .hero--inverted .hero__main-wrapper {
+        column-gap: 12.5rem;
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas: "title title" "image description" "image cta";
+    }
+}
+
+/* This theme config only applies to when the Map is active */
+@media screen and (min-width: 1023px) {
+    .location-map {
+        grid-template-columns: 1fr 50%;
+        padding-block-end: 3rem;
+    }
+
+    .location-map .hero__title {
+        margin-block-end: 4.375rem;
+    }
+
+    .location-map .hero__description {
+        align-self: center;
+        grid-area: description / description / cta / cta;
+    }
+}
+
+.hero__map-wrapper {
+    aspect-ratio: 16/9;
+    grid-area: image;
+    line-height: 0;
+    margin-block-start: 2.5rem;
+    width: 100%;
+}
+@media screen and (min-width: 1023px) {
+    .hero__map-wrapper {
+        margin-block-start: 0;
+        width: 52rem;
+    }
+}
+
+.icon__map {
+    height: 100%;
+    width: 100%;
+}
+/* #endregion */

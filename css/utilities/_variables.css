@@ -5,6 +5,7 @@
     /* Blue */
     --blue-100: #deedff;
     --blue-200: #0286f5;
+    --blue-300: #12599e;
     --blue-400: #0053aa;
     --blue-brand: #004c97;
     --blue-600: #073b73;
@@ -36,7 +37,7 @@
     /* 
 ###### SPACING ######
 */
-    --vertical-space-sm: 4.5rem; /* 72 */
+    --vertical-space-sm: 2.5rem; /* 40 */
     --vertical-space-md: 7.5rem; /* 120 */
     --vertical-space-lg: 18rem; /* 288 */
 
