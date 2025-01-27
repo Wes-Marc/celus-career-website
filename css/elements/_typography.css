@@ -109,6 +109,13 @@ img {
 .small-title {
     color: var(--blue-200);
     font-weight: 700;
-    margin-bottom: 0.75rem;
+    font-size: 0.75rem;
+    margin-block-end: 1rem;
     text-transform: uppercase;
+}
+@media screen and (min-width: 767px) {
+    .small-title {
+        font-size: 1rem;
+        margin-block-end: 1.5rem;
+    }
 }
