@@ -1,0 +1,22 @@
+.video {
+    padding-block: var(--vertical-space-sm);
+}
+@media screen and (min-width: 767px) {
+    .video {
+        padding-block: var(--vertical-space-md);
+    }
+}
+
+.video__wrapper {
+    aspect-ratio: 16 / 9;
+    border-radius: 0.75rem;
+    line-height: 0;
+    margin-inline: auto;
+    max-width: 80rem; /* 1280px */
+    overflow: hidden;
+}
+@media screen and (min-width: 767px) {
+    .video__wrapper {
+        border-radius: 1.5rem;
+    }
+}

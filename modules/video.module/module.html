@@ -1,0 +1,12 @@
+<section class="video">
+	<div class="video__main-wrapper content-wrapper">
+		<div class="video__wrapper">
+			{% video_player "embed_player" overrideable=False, 
+				type='scriptV4', hide_playlist=True, viral_sharing=False, 
+				embed_button=False, autoplay=False, hidden_controls=False, 
+				loop=False, muted=False, full_width=False, width='1280', 
+				height='720', player_id='{{ module.video_media.video.player_id }}', 
+				play_button_color=#0286f5 %}
+		</div>
+	</div>
+</section>

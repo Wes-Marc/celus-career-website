@@ -1,0 +1,125 @@
+[
+    {
+        "name": "video_content",
+        "label": "Section text",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "small_title",
+                "label": "Small title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "our customers"
+            },
+            {
+                "name": "title",
+                "label": "title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "CELUS is trusted by 10,000+ happy users around the world"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "required": false,
+                "locked": false,
+                "type": "richtext",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "<p>With over 10,000 designers, engineers, and innovators using CELUS worldwide, we are proud to have built a community that trusts and thrives with our platform.</p>"
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "video_media",
+        "label": "Video",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "type": "videoplayer",
+                "id": "58e49b7c-dbb7-5cbd-8332-2d87794b097e",
+                "label": "Video",
+                "name": "video",
+                "resizable": false,
+                "default": {
+                    "player_id": 176886993419,
+                    "height": 1080,
+                    "width": 1920,
+                    "player_type": "hsvideo2"
+                }
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "styles",
+        "label": "Styles",
+        "children": [
+            {
+                "name": "alignment",
+                "label": "Alignment",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "desktop_alignment",
+                        "label": "Desktop",
+                        "required": false,
+                        "locked": false,
+                        "type": "alignment",
+                        "inline_help_text": "",
+                        "help_text": "Position the text within it's container.",
+                        "alignment_direction": "HORIZONTAL",
+                        "default": {
+                            "horizontal_align": "CENTER"
+                        }
+                    },
+                    {
+                        "name": "mobile_alignment",
+                        "label": "Mobile",
+                        "required": false,
+                        "locked": false,
+                        "type": "alignment",
+                        "inline_help_text": "",
+                        "help_text": "Position the text within it's container.",
+                        "alignment_direction": "HORIZONTAL",
+                        "default": {
+                            "horizontal_align": "CENTER"
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {}
+            }
+        ],
+        "type": "group",
+        "tab": "STYLE"
+    }
+]
