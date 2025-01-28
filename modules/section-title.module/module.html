@@ -44,5 +44,10 @@
 				{{ module.section_title_content.description }}
 			</div>
 		{% endif %}
+		{% if module.section_cta.add_cta %}
+			<div class="section-title__cta">
+				{% cta label="Select a CTA" guid="{{ module.section_cta.cta }}" %}
+			</div>
+		{% endif %}
 	</div>
 </div>

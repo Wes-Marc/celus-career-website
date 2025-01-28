@@ -52,6 +52,44 @@
         "default": {}
     },
     {
+        "name": "section_cta",
+        "label": "CTA",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "add_cta",
+                "label": "Add cta",
+                "display": "toggle",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            },
+            {
+                "name": "cta",
+                "label": "CTA",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "type": "cta",
+                "visibility": {
+                    "controlling_field_path": "section_cta.add_cta",
+                    "controlling_value_regex": "true",
+                    "operator": "EQUAL"
+                },
+                "default": null
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
         "name": "styles",
         "label": "Styles",
         "children": [
