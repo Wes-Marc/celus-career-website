@@ -1,0 +1,102 @@
+[
+    {
+        "name": "section_title_content",
+        "label": "Content",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "small_title",
+                "label": "Small title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "features"
+            },
+            {
+                "name": "title",
+                "label": "Title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "From Idea to Innovation - in Minutes!"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "required": false,
+                "locked": false,
+                "type": "richtext",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "<p>Tired of the slow, manual design process? Our platform automates the early stages, simplifies component matching with AI, and streamlines high-level requirements. Enjoy a smoother, faster transition to layout and easier documentation.</p>"
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "styles",
+        "label": "Styles",
+        "children": [
+            {
+                "name": "section_title",
+                "label": "Alignment",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "desktop_alignment",
+                        "label": "Desktop",
+                        "required": false,
+                        "locked": false,
+                        "type": "alignment",
+                        "display_width": "half_width",
+                        "inline_help_text": "",
+                        "help_text": "Position the text within it's container.",
+                        "alignment_direction": "HORIZONTAL",
+                        "default": {
+                            "horizontal_align": "CENTER"
+                        }
+                    },
+                    {
+                        "name": "mobile_alignment",
+                        "label": "Mobile",
+                        "required": false,
+                        "locked": false,
+                        "type": "alignment",
+                        "display_width": "half_width",
+                        "inline_help_text": "",
+                        "help_text": "Position the text within it's container.",
+                        "alignment_direction": "HORIZONTAL",
+                        "default": {
+                            "horizontal_align": "CENTER"
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {}
+            }
+        ],
+        "type": "group",
+        "tab": "STYLE"
+    }
+]

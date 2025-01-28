@@ -113,7 +113,7 @@ img {
     margin-block-end: 1rem;
     text-transform: uppercase;
 }
-@media screen and (min-width: 767px) {
+@media screen and (min-width: 1023px) {
     .small-title {
         font-size: 1rem;
         margin-block-end: 1.5rem;

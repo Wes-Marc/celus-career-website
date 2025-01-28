@@ -1,0 +1,48 @@
+{% require_css %}
+	<style>
+		{% scope_css %}
+			.section-title__content-wrapper {
+				{% if module.styles.section_title.mobile_alignment.horizontal_align|lower == 'left' %}
+					align-items: flex-start;
+				{% elif module.styles.section_title.mobile_alignment.horizontal_align|lower == 'right' %}
+					align-items: flex-end;
+				{% else %}
+					align-items: center;
+				{% endif %}
+				text-align: {{ module.styles.section_title.mobile_alignment.horizontal_align|lower }}
+			}
+			@media screen and (min-width: 767px) {
+				.section-title__content-wrapper {
+					{% if module.styles.section_title.desktop_alignment.horizontal_align|lower == 'left' %}
+						align-items: flex-start;
+					{% elif module.styles.section_title.desktop_alignment.horizontal_align|lower == 'right' %}
+						align-items: flex-end;
+					{% else %}
+						align-items: center;
+					{% endif %}
+					text-align: {{ module.styles.section_title.desktop_alignment.horizontal_align|lower }}
+				}
+			}
+		{% end_scope_css %}
+	</style>
+{% end_require_css %}
+
+<div class="section-title">
+	<div class="section-title__content-wrapper content-wrapper">
+		{% if module.section_title_content.small_title %}
+			<p class="section-title__small-title small-title">
+				{{ module.section_title_content.small_title }}
+			</p>
+		{% endif %}
+		{% if module.section_title_content.title %}
+			<h2 class="section-title__title h1">
+				{{ module.section_title_content.title }}
+			</h2>
+		{% endif %}
+		{% if module.section_title_content.description %}
+			<div class="section-title__description">
+				{{ module.section_title_content.description }}
+			</div>
+		{% endif %}
+	</div>
+</div>
