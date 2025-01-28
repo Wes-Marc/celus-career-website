@@ -1,0 +1,66 @@
+<!--
+  templateType: section
+  label: Title & Module
+  isAvailableForNewContent: true
+  screenshotPath: "../images/section-previews/section-title.png"
+  description: "Section with a small title, title, description and empty module"
+-->
+{% dnd_section 
+  padding={
+    'default': {
+      'top': 40,
+      'right': 0,
+      'bottom': 40,
+      'left': 0
+    },
+    'mobile': {
+      'top': 20,
+      'right': 0,
+      'bottom': 20,
+      'left': 0
+    }
+  },
+  background_color="#ffffff"
+  full_width=true
+%}
+  {% dnd_column 
+    padding={
+      'top': 0,
+      'right': 0,
+      'bottom': 0,
+      'left': 0
+    }
+  %}
+    {% dnd_row %}
+      {% dnd_module path="../modules/section-title" %}{% end_dnd_module %}
+    {% end_dnd_row %}
+    {% dnd_row 
+      padding={
+        'top': 0,
+        'right': 0,
+        'bottom': 0,
+        'left': 0
+      }
+    %}
+      {% dnd_column 
+        padding={
+          'default': {
+            'top': 80,
+            'right': 0,
+            'bottom': 0,
+            'left': 0
+          },
+          'mobile': {
+            'top': 40,
+            'right': 0,
+            'bottom': 0,
+            'left': 0
+          }
+        }
+        width=12
+      %}
+        {# Empty module space #}
+      {% end_dnd_column %}
+    {% end_dnd_row %}
+  {% end_dnd_column %}
+{% end_dnd_section %}
