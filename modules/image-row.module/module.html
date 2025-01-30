@@ -1,0 +1,24 @@
+<section class="image-row">
+	<div class="image-row__main-wrapper content-wrapper">
+		{% for image in module.images %}
+			<div class="image-row__img-wrapper">
+				<img
+					class="image-row__img"
+					src="{{ image.img.src|escape_url }}"
+					alt="{{ image.img.alt|escape_attr }}"
+					srcset="
+						{{ resize_image_url(image.img.src|escape_url, 500, 500) }} 360w,
+						{{ resize_image_url(image.img.src|escape_url, 720, 720) }} 720w,
+					"
+					sizes="
+						((min-width: 320px) and (max-width: 425px)) 360px,
+						(min-width: 426px) 720px,
+						"
+					{{ image.img.loading != 'disabled' ? 'loading="{{ image.img.loading|escape_attr }}"' : '' }}
+					height="250"
+					width="250"
+				>
+			</div>
+		{% endfor %}
+	</div>
+</section>
