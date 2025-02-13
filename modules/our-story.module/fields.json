@@ -1,0 +1,79 @@
+[
+    {
+        "name": "our_story_content",
+        "label": "Content",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "title",
+                "label": "Title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "Our Story"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "required": false,
+                "locked": false,
+                "type": "richtext",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "<p>It all began in Munich’s innovation hub at the Technical University of Munich’s incubator. This is where the founders of CELUS (formerly Contunity) first met in 2017. Since then, co-founders Tobias Pohl, Alexander Pohl, and André Alcalde have built CELUS from the ground up.</p><p>In 2023, CELUS expanded by opening a tech hub in Porto, Portugal, followed by the launch of a commercial hub in Austin, Texas, in 2024. With over 100 employees across three locations, CELUS is on a mission to revolutionize the electronics industry.</p>"
+            },
+            {
+                "name": "cta",
+                "label": "CTA",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "type": "cta",
+                "default": null
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "our_story_media",
+        "label": "Media",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "image",
+                "label": "Image",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "responsive": false,
+                "resizable": false,
+                "show_loading": false,
+                "type": "image",
+                "default": {
+                    "size_type": "auto",
+                    "src": "../../images/grayscale-mountain.png",
+                    "alt": null,
+                    "loading": "lazy"
+                }
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    }
+]

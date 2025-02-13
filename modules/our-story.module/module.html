@@ -1,0 +1,39 @@
+<section class="our-story">
+	<div class="content-wrapper">
+		<div class="our-story__main-wrapper">
+			<div class="our-story__content-wrapper">
+				<h2 class="our-story__title h1">
+					{{ module.our_story_content.title }}
+				</h2>
+				<div class="our-story__description">
+					{{ module.our_story_content.description }}
+				</div>
+				<div class="our-story__cta">
+					{% cta label="Select a CTA" guid="{{ module.our_story_content.cta }}" %}
+				</div>
+			</div>
+			<div class="our-story__media-wrapper">
+				<img
+					class="our-story__accent"
+					src="{{ get_asset_url('/celus/themes/rh-website/images/module-icons/grid_background_bright.svg') }}"
+					alt=""
+				>
+				<img
+					class="our-story__image"
+					src="{{ module.our_story_media.image.src|escape_url }}"
+					alt="{{ module.our_story_media.image.alt|escape_attr }}"
+					srcset="
+						{{ resize_image_url(module.our_story_media.image.src|escape_url, 800, 600) }} 800w,
+						{{ resize_image_url(module.our_story_media.image.src|escape_url, 1024, 768) }} 1024w,
+					"
+					sizes="
+						((min-width: 320px) and (max-width: 425px)) 800px,
+						(min-width: 426px) 1024px
+					"
+					height="1024"
+					width="768"
+				>
+			</div>
+		</div>
+	</div>
+</section>
