@@ -1,0 +1,182 @@
+<section class="cards-2cols">
+	<div class="cards-2cols__main-wrapper content-wrapper">
+		{% for card in module.cards %}
+			{# CARD - DEFAULT #}
+			{% if card.type is equalto "default" %}
+				<div class="cards-2cols__card cards-2cols__card--default">
+					<div class="cards-2cols__description">
+						{{ card.default.title }}
+					</div>
+					<div class="cards-2cols__media">
+						<img
+							class="cards-2cols__image"
+							src="{{ card.default.image.src|escape_url }}"
+							alt="{{ card.default.image.alt|escape_attr }}"
+							srcset="
+								{{ resize_image_url(card.default.image.src|escape_url, 600, 400) }} 600w,
+								{{ resize_image_url(card.default.image.src|escape_url, 900, 680) }} 900w,
+							"
+							sizes="
+								((min-width: 320px) and (max-width: 425px)) 600px,
+								(min-width: 426px) 900px
+								"
+							{{ card.default.image.loading != 'disabled' ? 'loading="{{ card.default.image.loading }}"' : '' }}
+							height="680"
+							width="900"
+						>
+					</div>
+					{% if card.default.add_footnote %}
+						<div class="cards-2cols__footnote-wrapper">
+							<p class="cards-2cols__footnote">
+								{{ card.default.footnote }}
+							</p>
+						</div>
+					{% endif %}
+				</div>
+			{% endif %}
+
+			{# CARD - REVIEWS #}
+			{% if card.type is equalto "reviews" %}
+				<div class="cards-2cols__card cards-2cols__card--reviews">
+					<h2 class="cards-2cols__title--reviews">
+						Your Reviews
+					</h2>
+					<div class="cards-2cols__reviews">
+						<div class="cards-2cols__review">
+							<div class="cards-2cols__text">
+								{{ card.reviews.text_1 }}
+							</div>
+							<div class="cards-2cols__review-tool">
+								<img
+									class="cards-2cols__review-icon"
+									src="{{ card.reviews.image_1.src|escape_url }}"
+									alt="{{ card.reviews.image_1.alt|escape_attr }}"
+									srcset="
+										{{ resize_image_url(card.reviews.image_1.src|escape_url, 600, 400) }} 600w,
+										{{ resize_image_url(card.reviews.image_1.src|escape_url, 900, 680) }} 900w,
+									"
+									sizes="
+										((min-width: 320px) and (max-width: 425px)) 600px,
+										(min-width: 426px) 900px
+										"
+									{{ card.reviews.image_1.loading != 'disabled' ? 'loading="{{ card.reviews.image_1.loading }}"' : '' }}
+									height="680"
+									width="900"
+								>
+							</div>
+						</div>
+						<div class="cards-2cols__review">
+							<div class="cards-2cols__text">
+								{{ card.reviews.text_2 }}
+							</div>
+							<div class="cards-2cols__review-tool">
+								<img
+									class="cards-2cols__review-icon"
+									src="{{ card.reviews.image_2.src|escape_url }}"
+									alt="{{ card.reviews.image_2.alt|escape_attr }}"
+									srcset="
+										{{ resize_image_url(card.reviews.image_2.src|escape_url, 600, 400) }} 600w,
+										{{ resize_image_url(card.reviews.image_2.src|escape_url, 900, 680) }} 900w,
+									"
+									sizes="
+										((min-width: 320px) and (max-width: 425px)) 600px,
+										(min-width: 426px) 900px
+										"
+									{{ card.reviews.image_2.loading != 'disabled' ? 'loading="{{ card.reviews.image_2.loading }}"' : '' }}
+									height="680"
+									width="900"
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+			{% endif %}
+
+			{# CARD - OUR VALUES #}
+			{% if card.type is equalto "values" %}
+				<div class="cards-2cols__card cards-2cols__card--values">
+					<h2 class="cards-2cols__title--values">
+						{{ card.values.title }}
+					</h2>
+					<div class="cards-2cols__description--values">
+						{{ card.values.description }}
+					</div>
+					<div class="cards-2cols__cta--values">
+						{% cta label="Select a CTA" guid="{{ card.values.cta }}" %}
+					</div>
+					<div class="cards-2cols__media--values">
+						<img
+							class="cards-2cols__image--values"
+							src="{{ card.values.image.src|escape_url }}"
+							alt="{{ card.values.image.alt|escape_attr }}"
+							srcset="
+								{{ resize_image_url(card.values.image.src|escape_url, 600, 400) }} 600w,
+								{{ resize_image_url(card.values.image.src|escape_url, 900, 680) }} 900w,
+							"
+							sizes="
+								((min-width: 320px) and (max-width: 425px)) 600px,
+								(min-width: 426px) 900px
+								"
+							{{ card.values.image.loading != 'disabled' ? 'loading="{{ card.values.image.loading }}"' : '' }}
+							height="680"
+							width="900"
+						>
+					</div>
+				</div>
+			{% endif %}
+
+			{# CARD - OUR ACHIEVEMENTS #}
+			{% if card.type is equalto "achievements" %}
+				<div class="cards-2cols__card cards-2cols__card--carousel">
+					<h2 class="cards-2cols__title--carousel">
+						{{ card.achievements.title }}
+					</h2>
+					<div class="cards-2cols__description--carousel">
+						{{ card.achievements.description }}
+					</div>
+					<div class="cards-2cols__media--carousel">
+						<button class="cards-2cols__left-control no-button" data-status="off">
+							<svg xmlns="http://www.w3.org/2000/svg" class="cards-2cols__ctrl-icon-left" width="22" height="29" viewBox="0 0 22 29" fill="none"><path d="M21.6672 1.99883L21.6672 27.0034C21.6664 27.2566 21.5966 27.5047 21.4652 27.7212C21.3339 27.9376 21.146 28.1141 20.9218 28.2317C20.6976 28.3493 20.4456 28.4035 20.1929 28.3885C19.9402 28.3736 19.6963 28.2899 19.4876 28.1467L1.42875 15.6444C0.680001 15.1262 0.680001 13.8788 1.42875 13.3592L19.4876 0.85695C19.6959 0.712236 19.9399 0.627372 20.193 0.611579C20.4462 0.595786 20.6988 0.649668 20.9234 0.76737C21.1481 0.885072 21.3362 1.06209 21.4673 1.2792C21.5985 1.49631 21.6676 1.7452 21.6672 1.99883Z" fill="#D9D9D9"/></svg>
+						</button>
+						<div class="cards-2cols__panel">
+							<ul class="cards-2cols__slides">
+								{% for slide in card.achievements.slides %}
+									<li class="cards-2cols__slide" data-navitemref="cards-2cols__nav-item-{{ loop.index }}">
+										<img
+											class="cards-2cols__slide-image"
+											src="{{ slide.image.src|escape_url }}"
+											alt="{{ slide.image.alt|escape_attr }}"
+											srcset="
+												{{ resize_image_url(slide.image.src|escape_url, 600, 400) }} 600w,
+												{{ resize_image_url(slide.image.src|escape_url, 900, 680) }} 900w,
+											"
+											sizes="
+												((min-width: 320px) and (max-width: 425px)) 600px,
+												(min-width: 426px) 900px
+												"
+											{{ slide.image.loading != 'disabled' ? 'loading="{{ slide.image.loading }}"' : '' }}
+											height="680"
+											width="900"
+										>
+									</li>
+								{% endfor %}
+							</ul>
+						</div>
+						<ul class="cards-2cols__navigation">
+							{% for slide in card.achievements.slides %}
+								<li class="cards-2cols__nav-item-{{ loop.index }}" data-active="false">
+									<button class="cards-2cols__nav-btn no-button">
+										<span class="cards-2cols__nav-icon"></span>
+									</button>
+								</li>
+							{% endfor %}
+						</ul>
+						<button class="cards-2cols__right-control no-button" data-status="on">
+							<svg xmlns="http://www.w3.org/2000/svg" class="cards-2cols__ctrl-icon-right" width="22" height="29" viewBox="0 0 22 29" fill="none"><path d="M0.467581 27.0573L0.467581 2.05274C0.468375 1.79958 0.538198 1.55143 0.669533 1.335C0.800867 1.11857 0.988739 0.942059 1.21293 0.824463C1.43712 0.706867 1.68914 0.652639 1.94186 0.667618C2.19457 0.682598 2.43842 0.766215 2.64715 0.909472L20.706 13.4118C21.4548 13.9299 21.4548 15.1774 20.706 15.6969L2.64715 28.1992C2.43885 28.3439 2.19489 28.4288 1.94175 28.4446C1.68861 28.4604 1.43598 28.4065 1.21132 28.2888C0.986653 28.1711 0.798539 27.9941 0.667418 27.777C0.536296 27.5598 0.467182 27.311 0.467581 27.0573Z" fill="#D9D9D9"/></svg>
+						</button>
+					</div>
+				</div>
+			{% endif %}
+		{% endfor %}
+	</div>
+</section>
