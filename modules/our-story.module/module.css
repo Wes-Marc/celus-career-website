@@ -46,6 +46,7 @@
 
 .our-story__cta a {
     color: var(--white);
+    font-weight: 600;
 }
 
 .our-story__media-wrapper {

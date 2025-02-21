@@ -1,0 +1,335 @@
+[
+    {
+        "name": "cards",
+        "label": "Cards",
+        "required": false,
+        "locked": false,
+        "occurrence": {
+            "min": 1,
+            "max": 2,
+            "sorting_label_field": null,
+            "default": 2
+        },
+        "children": [
+            {
+                "name": "type",
+                "label": "Choose a Card type",
+                "required": false,
+                "locked": false,
+                "display": "select",
+                "inline_help_text": "",
+                "help_text": "",
+                "choices": [
+                    ["default", "Default"],
+                    ["reviews", "Reviews"],
+                    ["values", "Values"],
+                    ["achievements", "Achievements"]
+                ],
+                "type": "choice",
+                "placeholder": "",
+                "default": null
+            },
+            {
+                "name": "default",
+                "label": "Default",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "title",
+                        "label": "title",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>98%  of employees agreed that CELUS is a Great Place To Work!*</p>"
+                    },
+                    {
+                        "name": "image",
+                        "label": "Image",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/grayscale-mountain.png",
+                            "alt": null,
+                            "loading": "lazy"
+                        }
+                    },
+                    {
+                        "name": "add_footnote",
+                        "label": "Add footnote",
+                        "required": false,
+                        "locked": false,
+                        "type": "boolean",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": true
+                    },
+                    {
+                        "name": "footnote",
+                        "label": "Footnote",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "visibility": {
+                            "controlling_field_path": "cards.default.add_footnote",
+                            "controlling_value_regex": "true",
+                            "operator": "EQUAL"
+                        },
+                        "default": "*based on results of Great Place To Work survey 2024"
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "visibility": {
+                    "controlling_field_path": "cards.type",
+                    "controlling_value_regex": "default",
+                    "property": "choices",
+                    "operator": "EQUAL"
+                },
+                "default": {}
+            },
+            {
+                "name": "reviews",
+                "label": "Reviews",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "text_1",
+                        "label": "Top reviews",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>“Innovative start-up with very collaborative environment.”</p><p>“Dynamic and vibrant company.”</p>"
+                    },
+                    {
+                        "name": "image_1",
+                        "label": "Top reviews icon",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/grayscale-mountain.png",
+                            "alt": null,
+                            "loading": "lazy"
+                        }
+                    },
+                    {
+                        "name": "text_2",
+                        "label": "Bottom reviews",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>“The work atmosphere is dynamic and motivating, with supportive colleagues and a positive environment that encourages growth.”</p><p>“I would highly recommend this company to anyone looking for a place to grow their career.”</p>"
+                    },
+                    {
+                        "name": "image_2",
+                        "label": "Bottom reviews icon",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/grayscale-mountain.png",
+                            "alt": null,
+                            "loading": "lazy"
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "visibility": {
+                    "controlling_field_path": "cards.type",
+                    "controlling_value_regex": "reviews",
+                    "operator": "EQUAL"
+                },
+                "default": {}
+            },
+            {
+                "name": "values",
+                "label": "Values",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "title",
+                        "label": "Title",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "Our Values"
+                    },
+                    {
+                        "name": "description",
+                        "label": "Description",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>At CELUS, our values are the driving force behind everything we do, shaping our actions and decisions daily. They create a culture where innovation thrives, and our people are empowered, respected, and encouraged to grow.</p>"
+                    },
+                    {
+                        "name": "cta",
+                        "label": "CTA",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "type": "cta",
+                        "default": null
+                    },
+                    {
+                        "name": "image",
+                        "label": "Image",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/grayscale-mountain.png",
+                            "alt": null,
+                            "loading": "lazy"
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "visibility": {
+                    "controlling_field_path": "cards.type",
+                    "controlling_value_regex": "values",
+                    "operator": "EQUAL"
+                },
+                "default": {}
+            },
+            {
+                "name": "achievements",
+                "label": "Achievements",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "title",
+                        "label": "Title",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "Our Achievements"
+                    },
+                    {
+                        "name": "description",
+                        "label": "Description",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>"
+                    },
+                    {
+                        "name": "slides",
+                        "label": "Slides",
+                        "required": false,
+                        "locked": false,
+                        "occurrence": {
+                            "min": 1,
+                            "max": null,
+                            "sorting_label_field": null,
+                            "default": 1
+                        },
+                        "children": [
+                            {
+                                "name": "image",
+                                "label": "Image",
+                                "required": false,
+                                "locked": false,
+                                "inline_help_text": "",
+                                "help_text": "",
+                                "responsive": false,
+                                "resizable": false,
+                                "show_loading": false,
+                                "type": "image",
+                                "default": {
+                                    "size_type": "auto",
+                                    "src": "../../images/grayscale-mountain.png",
+                                    "alt": null,
+                                    "loading": "lazy"
+                                }
+                            }
+                        ],
+                        "type": "group",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": []
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "visibility": {
+                    "controlling_field_path": "cards.type",
+                    "controlling_value_regex": "achievements",
+                    "operator": "EQUAL"
+                },
+                "default": {}
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": []
+    }
+]
