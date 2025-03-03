@@ -1,0 +1,142 @@
+[
+    {
+        "name": "call_action_theme",
+        "label": "Module Theme",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "theme",
+                "label": "Theme",
+                "required": false,
+                "locked": false,
+                "display": "radio",
+                "inline_help_text": "",
+                "help_text": "",
+                "choices": [
+                    ["default", "Default"],
+                    ["white", "White"]
+                ],
+                "type": "choice",
+                "placeholder": "",
+                "default": "default"
+            },
+            {
+                "name": "align",
+                "label": "Align right",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "call_action_content",
+        "label": "Content",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "title",
+                "label": "Title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "Start designing with CELUS today"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "required": false,
+                "locked": false,
+                "type": "richtext",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "<p>Ready to take your designs to the next level? Sign up for free to see how our platform can revolutionize your design process. Let’s create something extraordinary together.</p>"
+            },
+            {
+                "name": "cta",
+                "label": "CTA",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "type": "cta",
+                "default": null
+            },
+            {
+                "name": "add_mobile_cta",
+                "label": "Add mobile CTA",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "Only add it when you need a different CTA on mobile or when you set an image",
+                "help_text": "",
+                "default": false
+            },
+            {
+                "name": "mobile_cta",
+                "label": "Mobile CTA",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "type": "cta",
+                "visibility": {
+                    "controlling_field_path": "call_action_content.add_mobile_cta",
+                    "controlling_value_regex": "true",
+                    "operator": "EQUAL"
+                },
+                "default": null
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "call_action_media",
+        "label": "Media",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "image",
+                "label": "Image",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "responsive": false,
+                "resizable": false,
+                "show_loading": false,
+                "type": "image",
+                "default": {
+                    "size_type": "auto",
+                    "src": "",
+                    "alt": null,
+                    "loading": "lazy"
+                }
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    }
+]
