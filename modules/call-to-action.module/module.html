@@ -1,0 +1,64 @@
+{% require_css %}
+	<style>
+		{% scope_css %}
+			.call-to-action__main-wrapper::after {
+				background-image: url("{{ get_asset_url('/celus/themes/rh-website/images/module-icons/grid_background_bright.svg') }}");
+				background-repeat: no-repeat;
+				background-position: right;
+			}
+
+			.call-to-action--white .call-to-action__main-wrapper::after {
+				background-image: url("{{ get_asset_url('/celus/themes/rh-website/images/module-icons/grid_background_forWhite.svg') }}");
+				background-repeat: no-repeat;
+				background-position: right;
+			}
+		{% end_scope_css %}
+	</style>
+{% end_require_css %}
+
+{% set callToActionTheme = module.call_action_theme.theme is equalto 'white' ? "call-to-action--white" : "" %}
+{% set hasImage = 'true' if module.call_action_media.image.src else 'false' %}
+{% set callToActionAlign = 'call-to-action--align-right' if module.call_action_theme.align else '' %}
+
+<section class="call-to-action {{ callToActionTheme }} {{ callToActionAlign }}" data-has-image="{{ hasImage }}">
+	<div class="content-wrapper">
+		<div class="call-to-action__main-wrapper">
+			<div class="call-to-action__content">
+				<h2 class="call-to-action__title">
+					{{ module.call_action_content.title }}
+				</h2>
+				<div class="call-to-action__description">
+					{{ module.call_action_content.description }}
+				</div>
+			</div>
+			<div class="call-to-action__cta" data-has-mobile-cta="{{ module.call_action_content.add_mobile_cta }}">
+				{% cta label="Select a CTA" guid="{{ module.call_action_content.cta }}" %}
+			</div>
+			{% if module.call_action_content.add_mobile_cta %}
+				<div class="call-to-action__mobile-cta">
+					{% cta label="Select a CTA" guid="{{ module.call_action_content.mobile_cta }}" %}
+				</div>
+			{% endif %}
+			{% if module.call_action_media.image.src %}
+				<div class="call-to-action__media">
+					<img
+						class="call-to-action__image"
+						src="{{ module.call_action_media.image.src|escape_url }}"
+						alt="{{ module.call_action_media.image.alt|escape_attr }}"
+						srcset="
+							{{ resize_image_url(module.call_action_media.image.src|escape_url, 640, 360) }} 640w,
+							{{ resize_image_url(module.call_action_media.image.src|escape_url, 960, 540) }} 960w,
+						"
+						sizes="
+							((min-width: 320px) and (max-width: 425px)) 640px,
+							(min-width: 426px) 960px
+							"
+						{{ module.call_action_media.image.loading != 'disabled' ? 'loading="{{ module.call_action_media.image.loading }}"' : '' }}
+						height="540"
+						width="960"
+					>
+				</div>
+			{% endif %}
+		</div>
+	</div>
+</section>
