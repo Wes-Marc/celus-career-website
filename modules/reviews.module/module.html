@@ -1,0 +1,48 @@
+<section class="reviews">
+	<div class="reviews__main-wrapper content-wrapper">
+		<div class="reviews__content">
+			{% for logo in module.logos %}
+				{% if logo.add_script %}
+					<div class="reviews__script-container">
+						{{ logo.review_script }}
+					</div>
+				{% elif logo.add_img_link %}
+					{% set rel = [] %}
+					{% if logo.img_link.no_follow %}
+						{% do rel.append("nofollow") %}
+					{% endif %}
+					{% if logo.img_link.open_in_new_tab %}
+						{% do rel.append("noopener") %}
+					{% endif %}
+					<div class="reviews__img-container">
+						<a
+							class="reviews__img-link"
+							href="{{ logo.img_link.url.href|escape_url }}"
+							{% if logo.img_link.open_in_new_tab %}target="_blank"{% endif %}
+							{% if rel %}rel="{{ rel|join(' ') }}"{% endif %}
+						>
+							<img
+								class="reviews__img"
+								src="{{ resize_image_url(logo.image.src|escape_url, 0, 96) }}"
+								alt="{{ logo.image.alt|escape_attr }}"
+								{{ logo.image.loading != 'disabled' ? 'loading="{{ logo.image.loading|escape_attr }}"' : '' }}
+								height="96"
+								width="192"
+							>
+						</a>
+					</div>
+				{% else %}
+					<div class="reviews__img-container">
+						<img
+							src="{{ resize_image_url(logo.image.src|escape_url, 0, 96) }}"
+							alt="{{ logo.image.alt|escape_attr }}"
+							{{ logo.image.loading != 'disabled' ? 'loading="{{ logo.image.loading|escape_attr }}"' : '' }}
+							height="96"
+							width="192"
+						>
+					</div>
+				{% endif %}
+			{% endfor %}
+		</div>
+	</div>
+</section>

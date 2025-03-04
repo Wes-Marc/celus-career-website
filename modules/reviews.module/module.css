@@ -1,0 +1,44 @@
+.reviews__main-wrapper {
+    position: relative;
+    overflow-x: hidden;
+    z-index: 1;
+}
+
+.reviews__content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+@media screen and (min-width: 767px) {
+    .reviews__content {
+        gap: 4.5rem;
+    }
+}
+
+.reviews__img-container,
+.reviews__script-container {
+    display: inline-block;
+    line-height: 0;
+    height: 7.5rem;
+}
+@media screen and (min-width: 767px) {
+    .reviews__img-container,
+    .reviews__script-container {
+        height: 10.5rem;
+    }
+}
+
+.reviews__img-container a,
+.reviews__script-container a {
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+}
+
+.reviews__img-container img,
+.reviews__script-container img {
+    height: 100%;
+    object-fit: contain;
+    width: 100%;
+}

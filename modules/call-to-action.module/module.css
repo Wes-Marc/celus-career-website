@@ -148,6 +148,7 @@
 .call-to-action--align-right .call-to-action__main-wrapper {
     border-radius: 0.75rem 0 0 0.75rem;
     padding-inline: 1rem 0;
+    position: unset;
 }
 @media screen and (min-width: 767px) {
     .call-to-action--align-right .call-to-action__main-wrapper {
@@ -158,10 +159,6 @@
     .call-to-action--align-right .call-to-action__main-wrapper {
         padding-inline: 4.5rem 0;
     }
-}
-
-.call-to-action--align-right .call-to-action__main-wrapper::after {
-    right: -10%;
 }
 
 /* WHITE THEME */
