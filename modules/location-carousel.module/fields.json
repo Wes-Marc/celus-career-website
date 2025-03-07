@@ -1,0 +1,129 @@
+[
+    {
+        "name": "slides",
+        "label": "Slides",
+        "required": false,
+        "locked": false,
+        "occurrence": {
+            "min": 1,
+            "max": null,
+            "sorting_label_field": null,
+            "default": 1
+        },
+        "children": [
+            {
+                "name": "add_icon",
+                "label": "Add icon",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            },
+            {
+                "name": "icon",
+                "label": "Choose an icon",
+                "required": false,
+                "locked": false,
+                "display": "select",
+                "inline_help_text": "",
+                "help_text": "",
+                "choices": [
+                    ["icon-1", "Icon 1"],
+                    ["icon-2", "Icon 2"],
+                    ["icon-3", "Icon 3"]
+                ],
+                "type": "choice",
+                "placeholder": "",
+                "visibility": {
+                    "controlling_field_path": "slides.add_icon",
+                    "controlling_value_regex": "true",
+                    "operator": "EQUAL"
+                },
+                "default": null
+            },
+            {
+                "name": "media",
+                "label": "Media",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "image",
+                        "label": "Image",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/large-placeholder-image.png",
+                            "alt": null,
+                            "loading": "lazy"
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {}
+            },
+            {
+                "name": "content",
+                "label": "Content",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "title",
+                        "label": "Title",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "Title"
+                    },
+                    {
+                        "name": "description",
+                        "label": "Description",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>Add a description here...</p>"
+                    },
+                    {
+                        "name": "cta",
+                        "label": "CTA",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "type": "cta",
+                        "default": null
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {}
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": []
+    }
+]
