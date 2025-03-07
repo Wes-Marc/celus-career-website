@@ -19,8 +19,9 @@
 .reviews__img-container,
 .reviews__script-container {
     display: inline-block;
-    line-height: 0;
     height: 7.5rem;
+    line-height: 0;
+    max-width: 12.5rem;
 }
 @media screen and (min-width: 767px) {
     .reviews__img-container,
