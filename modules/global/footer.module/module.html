@@ -1,0 +1,58 @@
+{% import "/celus/themes/rh-website/macros/social_media_icons.html" %}
+
+<footer class="footer">
+	<div class="footer__main-container content-wrapper">
+		<div class="footer__wrapper-top">
+			<nav class="footer__navigation" aria-label="Footer navigation">
+				<ul class="footer__navigation-wrapper no-list">
+					{% for category in module.navigation.categories %}
+						<li class="footer__navigation-category">
+							<p class="footer__navigation-category-title">{{ category.title }}</p>
+							<ul class="footer__subnavigation no-list">
+								{% for item in category.subnavigation %}
+									<li class="footer__subnavigation-item">
+										<a href="{{ item.subnavigation_link.url.href }}" class="footer__subnavigation-link">
+											{{ item.subnavigation_name }}
+										</a>
+										<div class="footer__subnavigation-icon">
+											<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M5.90601 13.8635H12.5797V17.7392L18.0432 12.0275L12.5797 6.31592V10.1916H5.90601V13.8635Z" fill="#004C97"/></svg>
+										</div>
+									</li>
+								{% endfor %}
+							</ul>
+						</li>
+					{% endfor %}
+				</ul>
+			</nav>
+		</div>
+		<div class="footer__social-media-wrapper">
+			{{ renderSocialMediaIcons(["facebook", "twitter", "instagram", "linkedin", "youtube", "tiktok", "wechat"]) }}
+		</div>
+		<div class="footer__logo-wrapper">
+			<a href="https://{{ content.resolvedDomain }}" class="footer__logo-link">
+				<img class="footer__logo" src="{{ brand_settings.logos[1].src }}" alt="{{ brand_settings.logos[1].alt }}">
+			</a>
+			{% if module.add_slogan %}
+				<div class="footer__slogan">
+					{{ module.slogan }}
+				</div>
+			{% endif %}
+		</div>
+		<div class="footer__wrapper-bottom">
+			<span class="footer__footnote-wrapper">
+				<p class="footer__footnote">
+					CELUS &copy; 
+					<time id="footer__footnote-year"></time> - CELUS GmbH.
+				</p>
+				<p class="footer__footnote">All rights reserved.</p>
+			</span>
+			<span class="footer__aditional-links-wrapper">
+				{% for aditionalLink in module.aditional_links.aditional_link %}
+					<a href="{{ aditionalLink.link.url.href }}" class="footer__aditional-link">
+						{{ aditionalLink.text }}
+					</a>
+				{% endfor %}
+			</span>
+		</div>
+	</div>
+</footer>
