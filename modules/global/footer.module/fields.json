@@ -1,0 +1,188 @@
+[
+    {
+        "name": "add_slogan",
+        "label": "Add slogan",
+        "required": false,
+        "locked": false,
+        "type": "boolean",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": false
+    },
+    {
+        "name": "slogan",
+        "label": "Slogan text",
+        "required": false,
+        "locked": false,
+        "type": "richtext",
+        "inline_help_text": "",
+        "help_text": "",
+        "visibility": {
+            "controlling_field_path": "add_slogan",
+            "controlling_value_regex": "true",
+            "operator": "EQUAL"
+        },
+        "default": "<p><a href='https://celus.io'>LEARN MORE</a> about the new era of electronics design.</p>"
+    },
+    {
+        "name": "navigation",
+        "label": "Navigation",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "categories",
+                "label": "Categories",
+                "required": false,
+                "locked": false,
+                "occurrence": {
+                    "min": 1,
+                    "max": null,
+                    "sorting_label_field": null,
+                    "default": null
+                },
+                "children": [
+                    {
+                        "name": "title",
+                        "label": "Title",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": null
+                    },
+                    {
+                        "name": "subnavigation",
+                        "label": "Navigation item",
+                        "required": false,
+                        "locked": false,
+                        "occurrence": {
+                            "min": 1,
+                            "max": null,
+                            "sorting_label_field": null,
+                            "default": null
+                        },
+                        "children": [
+                            {
+                                "name": "subnavigation_name",
+                                "label": "Name",
+                                "required": false,
+                                "locked": false,
+                                "validation_regex": "",
+                                "validation_error_message": "",
+                                "allow_new_line": false,
+                                "show_emoji_picker": false,
+                                "type": "text",
+                                "placeholder": "",
+                                "inline_help_text": "",
+                                "help_text": "",
+                                "default": null
+                            },
+                            {
+                                "name": "subnavigation_link",
+                                "label": "Link",
+                                "required": false,
+                                "locked": false,
+                                "supported_types": ["EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG"],
+                                "type": "link",
+                                "inline_help_text": "",
+                                "help_text": "",
+                                "default": {
+                                    "url": {
+                                        "content_id": null,
+                                        "type": "EXTERNAL",
+                                        "href": ""
+                                    },
+                                    "open_in_new_tab": false,
+                                    "no_follow": false
+                                }
+                            }
+                        ],
+                        "type": "group",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": []
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": []
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "aditional_links",
+        "label": "Aditional links",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "aditional_link",
+                "label": "Links",
+                "required": false,
+                "locked": false,
+                "occurrence": {
+                    "min": null,
+                    "max": null,
+                    "sorting_label_field": null,
+                    "default": null
+                },
+                "children": [
+                    {
+                        "name": "text",
+                        "label": "Text",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": null
+                    },
+                    {
+                        "name": "link",
+                        "label": "Link",
+                        "required": false,
+                        "locked": false,
+                        "supported_types": ["EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG"],
+                        "type": "link",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": {
+                            "url": {
+                                "content_id": null,
+                                "type": "EXTERNAL",
+                                "href": ""
+                            },
+                            "open_in_new_tab": false,
+                            "no_follow": false
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": []
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    }
+]
