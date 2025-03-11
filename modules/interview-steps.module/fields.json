@@ -1,0 +1,127 @@
+[
+    {
+        "name": "section",
+        "label": "Section Titles",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "small_title",
+                "label": "Small title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "interview"
+            },
+            {
+                "name": "title",
+                "label": "Title",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": false,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "Step By Step"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "required": false,
+                "locked": false,
+                "type": "richtext",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": "<p>Let us walk you through the steps of your interview.</p>"
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "content",
+        "label": "Content",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "steps",
+                "label": "Steps",
+                "required": false,
+                "locked": false,
+                "occurrence": {
+                    "min": 2,
+                    "max": null,
+                    "sorting_label_field": null,
+                    "default": 2
+                },
+                "children": [
+                    {
+                        "name": "image",
+                        "label": "Image",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/grayscale-mountain.png",
+                            "alt": null,
+                            "loading": "disabled"
+                        }
+                    },
+                    {
+                        "name": "title",
+                        "label": "Title",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "Step X"
+                    },
+                    {
+                        "name": "description",
+                        "label": "Description",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>This is the first step in our recruitment process, where a structured interview is conducted to assess your alignment with the role and our team culture. We’ll also provide an overview of our company’s values, mission, and work environment, and address any questions you may have.</p>"
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": []
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    }
+]
