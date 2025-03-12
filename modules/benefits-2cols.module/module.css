@@ -65,3 +65,23 @@
     color: var(--gray-600);
     margin-bottom: 0;
 }
+
+.benefits-2cols__footnote {
+    margin-block-start: 5rem;
+    text-align: center;
+}
+@media screen and (min-width: 1023px) {
+    .benefits-2cols__footnote {
+        padding-inline: 3rem;
+    }
+}
+
+.benefits-2cols__footnote p {
+    font-size: 0.875rem;
+    margin: 0;
+}
+@media screen and (min-width: 1023px) {
+    .benefits-2cols__footnote p {
+        font-size: 1.25rem;
+    }
+}

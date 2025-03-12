@@ -17,5 +17,10 @@
 				</div>
 			{% endfor %}
 		</div>
+		{% if module.add_footnote %}
+			<div class="benefits-2cols__footnote">
+				{{ module.benefits_footnote }}
+			</div>
+		{% endif %}
 	</div>
 </section>
