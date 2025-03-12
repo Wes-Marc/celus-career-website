@@ -56,5 +56,30 @@
         "inline_help_text": "",
         "help_text": "",
         "default": []
+    },
+    {
+        "name": "add_footnote",
+        "label": "Add footnote",
+        "required": false,
+        "locked": false,
+        "type": "boolean",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": true
+    },
+    {
+        "name": "benefits_footnote",
+        "label": "Footnote",
+        "required": false,
+        "locked": false,
+        "type": "richtext",
+        "inline_help_text": "",
+        "help_text": "",
+        "visibility": {
+            "controlling_field_path": "add_footnote",
+            "controlling_value_regex": "true",
+            "operator": "EQUAL"
+        },
+        "default": "<p>Since our benefits package vary by office location, you can find more detailed information directly in the job descriptions or on our website or during the interview process.</p>"
     }
 ]
