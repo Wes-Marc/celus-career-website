@@ -1,0 +1,67 @@
+.benefits-2cols {
+    position: relative;
+}
+
+.benefits-2cols__main-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+.benefits-2cols__cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(max(18rem, calc((100% - 1.5rem) / 2)), 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.benefits-2cols__card {
+    background: var(--gray-50);
+    border-radius: 1.125rem;
+    box-shadow: 0.375rem 0.9375rem 1.25rem rgba(0, 0, 0, 0.08);
+    display: flex;
+    gap: 0.75rem;
+    flex-direction: column;
+    padding: 3rem 1.5rem;
+}
+@media screen and (min-width: 767px) {
+    .benefits-2cols__card {
+        padding: 3rem;
+    }
+}
+
+.benefits-2cols__title-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.benefits-2cols__icon-wrapper {
+    line-height: 0;
+}
+
+.benefits-2cols__icon-wrapper svg {
+    height: 2rem;
+    width: 2rem;
+}
+@media screen and (min-width: 767px) {
+    .benefits-2cols__icon-wrapper svg {
+        height: 2.75rem;
+        width: 2.75rem;
+    }
+}
+
+.benefits-2cols__card-title {
+    color: var(--black);
+    font-size: 1.25rem;
+    margin-bottom: 0;
+}
+@media screen and (min-width: 767px) {
+    .benefits-2cols__card-title {
+        font-size: 1.5rem;
+    }
+}
+
+.benefits-2cols__card-description p {
+    color: var(--gray-600);
+    margin-bottom: 0;
+}

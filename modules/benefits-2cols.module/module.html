@@ -1,0 +1,21 @@
+<section class="benefits-2cols">
+	<div class="benefits-2cols__main-wrapper content-wrapper">
+		<div class="benefits-2cols__cards-wrapper">
+			{% for benefit in module.benefits %}
+				<div class="benefits-2cols__card">
+					<span class="benefits-2cols__icon-wrapper">
+						{{ benefit.icon }}
+					</span>
+					<div class="benefits-2cols__title-wrapper">
+						<h3 class="benefits-2cols__card-title">
+							{{ benefit.title }}
+						</h3>
+						<span class="benefits-2cols__card-description">
+							{{ benefit.description }}
+						</span>
+					</div>
+				</div>
+			{% endfor %}
+		</div>
+	</div>
+</section>
