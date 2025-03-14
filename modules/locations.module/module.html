@@ -1,0 +1,46 @@
+<section class="locations {{ 'locations--white' if module.locations_theme.theme == 'white' }}">
+	<div class="content-wrapper">
+		<div class="locations__main-wrapper">
+			<div class="locations__media">
+				<img
+					class="locations__image"
+					src="{{ module.media.image.src|escape_url }}"
+					alt="{{ module.media.image.alt|escape_attr }}"
+					srcset="
+						{{ resize_image_url(module.media.image.src|escape_url, 600, 400) }} 600w,
+						{{ resize_image_url(module.media.image.src|escape_url, 800, 1200) }} 800w,
+					"
+					sizes="
+						((min-width: 320px) and (max-width: 425px)) 600px,
+						800px
+						"
+					{{ module.media.image.loading != 'disabled' ? 'loading="{{ module.media.image.loading }}"' : '' }}
+					height="1200"
+					width="800"
+				>
+			</div>
+			<div class="locations__content">
+				<h2 class="locations__title h1">
+					{{ module.content.title }}
+				</h2>
+				<div class="locations__description">
+					{{ module.content.description }}
+				</div>
+				<div class="locations__cta-wrapper">
+					<div class="locations__cta">
+						{% cta label="Select a CTA" guid="{{ module.content.cta_1 }}" %}
+						<span class="locations__cta-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="30" height="29" viewBox="0 0 30 29" fill="none"><path d="M29.1436 14.7255C29.1436 6.88811 22.7896 0.53418 14.9522 0.53418C7.11484 0.53418 0.760911 6.88811 0.760911 14.7255C0.760911 22.5629 7.11484 28.9168 14.9522 28.9168C22.7896 28.9168 29.1436 22.5629 29.1436 14.7255ZM15.754 17.1584H6.91048V12.2926L15.754 12.2926V7.1568L22.994 14.7255L15.754 22.2942V17.1584Z" fill="#ffffff"/></svg>
+						</span>
+					</div>
+					<div class="locations__cta">
+						{% cta label="Select a CTA" guid="{{ module.content.cta_2 }}" %}
+						<span class="locations__cta-icon">
+							<svg xmlns="http://www.w3.org/2000/svg" width="30" height="29" viewBox="0 0 30 29" fill="none"><path d="M29.1436 14.7255C29.1436 6.88811 22.7896 0.53418 14.9522 0.53418C7.11484 0.53418 0.760911 6.88811 0.760911 14.7255C0.760911 22.5629 7.11484 28.9168 14.9522 28.9168C22.7896 28.9168 29.1436 22.5629 29.1436 14.7255ZM15.754 17.1584H6.91048V12.2926L15.754 12.2926V7.1568L22.994 14.7255L15.754 22.2942V17.1584Z" fill="#ffffff"/></svg>
+						</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

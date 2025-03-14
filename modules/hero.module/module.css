@@ -24,7 +24,7 @@
 @media screen and (min-width: 1023px) {
     .hero__main-wrapper {
         grid-template-columns: 2fr 1fr;
-        grid-template-rows: auto auto auto;
+        grid-template-rows: auto auto minmax(7.5rem, 1fr);
         grid-template-areas: "title title" "description image" "cta image";
         column-gap: 3rem;
         padding-block: 6rem 8rem;
@@ -44,10 +44,12 @@
 
 .hero__description {
     grid-area: description;
+    margin-block-end: 2.5rem;
     text-align: center;
 }
 @media screen and (min-width: 1023px) {
     .hero__description {
+        margin: 0;
         max-width: 35.375rem; /* 566px */
         text-align: left;
     }
@@ -68,7 +70,7 @@
 
 .hero__cta {
     grid-area: cta;
-    margin-block: 2.5rem;
+    margin-block-end: 2.5rem;
     text-align: center;
 }
 @media screen and (min-width: 1023px) {
