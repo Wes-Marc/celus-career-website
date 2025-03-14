@@ -1,0 +1,119 @@
+[
+    {
+        "name": "section_title",
+        "label": "Section Title",
+        "required": false,
+        "locked": false,
+        "validation_regex": "",
+        "validation_error_message": "",
+        "allow_new_line": false,
+        "show_emoji_picker": false,
+        "type": "text",
+        "placeholder": "",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": "Our Achievements"
+    },
+    {
+        "name": "badges",
+        "label": "Badges",
+        "required": false,
+        "locked": false,
+        "occurrence": {
+            "min": 1,
+            "max": null,
+            "sorting_label_field": null,
+            "default": 1
+        },
+        "children": [
+            {
+                "name": "media",
+                "label": "Media type",
+                "required": false,
+                "locked": false,
+                "display": "select",
+                "inline_help_text": "",
+                "help_text": "",
+                "choices": [
+                    ["image", "Image"],
+                    ["svg", "SVG"]
+                ],
+                "type": "choice",
+                "placeholder": "",
+                "default": null
+            },
+            {
+                "name": "image",
+                "label": "Image",
+                "required": false,
+                "locked": false,
+                "inline_help_text": "",
+                "help_text": "",
+                "responsive": false,
+                "resizable": false,
+                "show_loading": false,
+                "type": "image",
+                "visibility": {
+                    "controlling_field_path": "badges.media",
+                    "controlling_value_regex": "image",
+                    "operator": "EQUAL"
+                },
+                "default": {
+                    "size_type": "auto",
+                    "src": "../../images/grayscale-mountain.png",
+                    "alt": null,
+                    "loading": "lazy"
+                }
+            },
+            {
+                "name": "svg",
+                "label": "SVG Code",
+                "required": false,
+                "locked": false,
+                "validation_regex": "",
+                "validation_error_message": "",
+                "allow_new_line": true,
+                "show_emoji_picker": false,
+                "type": "text",
+                "placeholder": "",
+                "inline_help_text": "Add the svg code",
+                "help_text": "",
+                "visibility": {
+                    "controlling_field_path": "badges.media",
+                    "controlling_value_regex": "svg",
+                    "operator": "EQUAL"
+                },
+                "default": null
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": []
+    },
+    {
+        "name": "add_cta",
+        "label": "Add CTA",
+        "required": false,
+        "locked": false,
+        "type": "boolean",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": false
+    },
+    {
+        "name": "achievements_cta",
+        "label": "CTA",
+        "required": false,
+        "locked": false,
+        "inline_help_text": "",
+        "help_text": "",
+        "type": "cta",
+        "visibility": {
+            "controlling_field_path": "add_cta",
+            "controlling_value_regex": "true",
+            "operator": "EQUAL"
+        },
+        "default": null
+    }
+]

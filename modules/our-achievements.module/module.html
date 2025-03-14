@@ -1,0 +1,103 @@
+<section class="achievements">
+	<div class="content-wrapper">
+		<div class="achievements__main-wrapper">
+			<div class="achievements__section-title-wrapper">
+				<h2 class="achievements__section-title">
+					{{ module.section_title }}
+				</h2>
+			</div>
+			<div class="achievements__badges-wrapper">
+				<div class="achievements__badge-highlight">
+					{% for badge in module.badges %}
+						{% if loop.index < 3 %}
+							<div class="achievements__badge">
+								{% if badge.media is equalto 'image' %}
+									<img
+										class="achievements__image"
+										src="{{ badge.image.src|escape_url }}"
+										alt="{{ badge.image.alt|escape_attr }}"
+										srcset="
+											{{ resize_image_url(badge.image.src|escape_url, 600, 400) }} 600w,
+											{{ resize_image_url(badge.image.src|escape_url, 900, 680) }} 900w,
+										"
+										sizes="
+											((min-width: 320px) and (max-width: 425px)) 600px,
+											(min-width: 426px) 900px
+											"
+										{{ badge.image.loading != 'disabled' ? 'loading="{{ badge.image.loading }}"' : '' }}
+										height="680"
+										width="900"
+									>
+								{% else %}
+									{{ badge.svg }}
+								{% endif %}
+							</div>
+						{% endif %}
+					{% endfor %}
+					</div>
+					<div class="achievements__badge-square">
+						{% for badge in module.badges %}
+							{% if loop.index >= 3 and loop.index < 6 %}
+								<div class="achievements__badge">
+									{% if badge.media is equalto 'image' %}
+										<img
+											class="achievements__image"
+											src="{{ badge.image.src|escape_url }}"
+											alt="{{ badge.image.alt|escape_attr }}"
+											srcset="
+												{{ resize_image_url(badge.image.src|escape_url, 600, 400) }} 600w,
+												{{ resize_image_url(badge.image.src|escape_url, 900, 680) }} 900w,
+											"
+											sizes="
+												((min-width: 320px) and (max-width: 425px)) 600px,
+												(min-width: 426px) 900px
+												"
+											{{ badge.image.loading != 'disabled' ? 'loading="{{ badge.image.loading }}"' : '' }}
+											height="680"
+											width="900"
+										>
+									{% else %}
+										{{ badge.svg }}
+									{% endif %}
+								</div>
+							{% endif %}
+						{% endfor %}
+					</div>
+					<div class="achievements__badge-small">
+						{% for badge in module.badges %}
+							{% if loop.index >= 6 %}
+								<div class="achievements__badge">
+									{% if badge.media is equalto 'image' %}
+										<img
+											class="achievements__image"
+											src="{{ badge.image.src|escape_url }}"
+											alt="{{ badge.image.alt|escape_attr }}"
+											srcset="
+												{{ resize_image_url(badge.image.src|escape_url, 600, 400) }} 600w,
+												{{ resize_image_url(badge.image.src|escape_url, 900, 680) }} 900w,
+											"
+											sizes="
+												((min-width: 320px) and (max-width: 425px)) 600px,
+												(min-width: 426px) 900px
+												"
+											{{ badge.image.loading != 'disabled' ? 'loading="{{ badge.image.loading }}"' : '' }}
+											height="680"
+											width="900"
+										>
+									{% else %}
+										{{ badge.svg }}
+									{% endif %}
+								</div>
+							{% endif %}
+						{% endfor %}
+					</div>
+				{% endfor %}
+			</div>
+			{% if module.add_cta %}
+				<div class="achievements__cta-wrapper">
+					{% cta label="Select a CTA" guid="{{ module.achievements_cta }}" %}
+				</div>
+			{% endif %}
+		</div>
+	</div>
+</section>
