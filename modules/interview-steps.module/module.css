@@ -3,11 +3,6 @@
     overflow: hidden;
     position: relative;
 }
-@media screen and (min-width: 767px) {
-    .interview {
-        padding-block-start: 5rem;
-    }
-}
 @media screen and (min-width: 1023px) {
     .interview {
         background: var(--blue-200);
