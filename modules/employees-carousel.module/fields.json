@@ -1,0 +1,142 @@
+[
+    {
+        "name": "employees_theme",
+        "label": "Theme",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "add_scroll_animation",
+                "label": "Add scroll animation",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
+        "name": "slides",
+        "label": "Slides",
+        "required": false,
+        "locked": false,
+        "occurrence": {
+            "min": 1,
+            "max": null,
+            "sorting_label_field": null,
+            "default": 1
+        },
+        "children": [
+            {
+                "name": "media",
+                "label": "Media",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "image",
+                        "label": "Image",
+                        "required": false,
+                        "locked": false,
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "responsive": false,
+                        "resizable": false,
+                        "show_loading": false,
+                        "type": "image",
+                        "default": {
+                            "size_type": "auto",
+                            "src": "../../images/large-placeholder-image.png",
+                            "alt": null,
+                            "loading": "lazy"
+                        }
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {}
+            },
+            {
+                "name": "content",
+                "label": "Content",
+                "required": false,
+                "locked": false,
+                "children": [
+                    {
+                        "name": "position",
+                        "label": "Content position",
+                        "required": false,
+                        "locked": false,
+                        "display": "radio",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "choices": [
+                            ["top-l", "Top left"],
+                            ["top-r", "Top right"],
+                            ["bottom-l", "Bottom left"],
+                            ["bottom-r", "Bottom right"]
+                        ],
+                        "type": "choice",
+                        "placeholder": "",
+                        "default": "bottom-l"
+                    },
+                    {
+                        "name": "employee_name",
+                        "label": "Name",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "Name"
+                    },
+                    {
+                        "name": "job",
+                        "label": "Job title",
+                        "required": false,
+                        "locked": false,
+                        "validation_regex": "",
+                        "validation_error_message": "",
+                        "allow_new_line": false,
+                        "show_emoji_picker": false,
+                        "type": "text",
+                        "placeholder": "",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": null
+                    },
+                    {
+                        "name": "description",
+                        "label": "Description",
+                        "required": false,
+                        "locked": false,
+                        "type": "richtext",
+                        "inline_help_text": "",
+                        "help_text": "",
+                        "default": "<p>Add a description here...</p>"
+                    }
+                ],
+                "type": "group",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {}
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": []
+    }
+]
