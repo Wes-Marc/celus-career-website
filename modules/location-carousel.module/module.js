@@ -33,7 +33,9 @@ function handleLocationSection(entries, observer) {
                 and the controls are not visible. So checks if button is visible,
                 and rotates the carousel only if it is.
             */
-            if (window.getComputedStyle(locCarousel.btnNextSlide).display !== "none") {
+            const visibleCtrl = window.getComputedStyle(locCarousel.btnNextSlide).display !== "none";
+            const autoScroll = document.querySelector(".loc-carousel").getAttribute("data-auto-scroll");
+            if (visibleCtrl && autoScroll) {
                 intervalId = setInterval(nextSlide, 8000);
             } else {
                 return;

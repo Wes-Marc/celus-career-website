@@ -1,5 +1,27 @@
 [
     {
+        "name": "locations_theme",
+        "label": "Theme",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "add_scroll_animation",
+                "label": "Add scroll animation",
+                "required": false,
+                "locked": false,
+                "type": "boolean",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": false
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
         "name": "slides",
         "label": "Slides",
         "required": false,
