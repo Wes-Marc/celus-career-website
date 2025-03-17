@@ -33,16 +33,18 @@
 								{{ slide.content.description }}
 							</div>
 						{% endif %}
-						{% if slide.content.title %}
-							<div class="employees-carousel__title-wrapper">
+						<div class="employees-carousel__title-wrapper">
+							{% if slide.content.employee_name %}
 								<h3 class="employees-carousel__name">
 									{{ slide.content.employee_name }}
 								</h3>
+							{% endif %}
+							{% if slide.content.job %}
 								<h3 class="employees-carousel__job">
 									{{ slide.content.job }}
 								</h3>
-							</div>
-						{% endif %}
+							{% endif %}
+						</div>
 					</div>
 				</li>
 			{% endfor %}
