@@ -1,0 +1,38 @@
+<section class="awards">
+	<div class="content-wrapper">
+		<div class="awards__main-wrapper">
+			<div class="awards__section-title-wrapper">
+				<h2 class="awards__section-title">
+					{{ module.section_title.title }}
+				</h2>
+			</div>
+			<div class="awards__award-wrapper">
+				{% for award in module.awards %}
+					<div class="awards__award">
+						<div class="awards__media">
+							<img
+								class="awards__image"
+								src="{{ award.image.src|escape_url }}"
+								alt="award.image.alt|escape_attr"
+								srcset="
+									{{ resize_image_url(award.image.src|escape_url, 500, 500) }} 500w,
+									{{ resize_image_url(award.image.src|escape_url, 800, 800) }} 800w,
+								"
+								sizes="
+									((min-width: 320px) and (max-width: 425px)) 500px,
+									800px
+									"
+								{{ award.image.loading != 'disabled' ? 'loading="{{ award.image.loading }}"' : '' }}
+								height="500"
+								width="500"
+							>
+						</div>
+						<div class="awards__content">
+							{{ award.description }}
+						</div>
+					</div>
+				{% endfor %}
+			</div>
+		</div>
+	</div>
+</section>
