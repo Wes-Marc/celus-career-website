@@ -1,3 +1,5 @@
+{% import "/celus/themes/rh-website/macros/social_media_icons.html" %}
+
 <section class="positions">
 	<div class="positions__main-wrapper content-wrapper">
 		<div id="positions__filter-wrapper" class="positions__filter-wrapper">
@@ -30,5 +32,13 @@
 			</button>
 		</div>
 		<div id="job-postings" class="positions__jobs"></div>
+		<div class="positions__no-jobs">
+			<div class="positions__no-jobs-description">
+				<p>We currently have no open positions, but be sure to follow us on social media and visit this website regularly for new opportunities.</p>
+			</div>
+			<div class="positions__no-jobs-socials">
+				{{ renderSocialMediaIcons(["linkedin", "youtube", "facebook", "instagram"]) }}
+			</div>
+		</div>
 	</div>
 </section>

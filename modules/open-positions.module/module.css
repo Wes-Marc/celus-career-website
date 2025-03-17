@@ -1,5 +1,5 @@
 .positions__filter-wrapper {
-    display: flex;
+    display: none;
     flex-wrap: wrap;
     gap: 1.5rem;
     justify-content: center;
@@ -155,4 +155,30 @@
 
 .positions__link:hover .positions__icon svg path {
     stroke: var(--white);
+}
+
+/* WHEN THERE'S NO JOBS POSTED */
+.positions__no-jobs {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    justify-content: center;
+    margin-inline: auto;
+    max-width: 29.625rem;
+}
+
+.positions__no-jobs-description p {
+    color: var(--gray-600);
+    margin: 0;
+    text-align: center;
+}
+
+.positions__no-jobs-socials {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.positions__no-jobs .icon__social-media:hover svg path {
+    fill: var(--blue-200);
 }
