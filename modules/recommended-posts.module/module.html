@@ -1,0 +1,129 @@
+<section class="recommended-posts">
+	<div class="recommended-posts__main-wrapper content-wrapper">
+		<div class="recommended-posts__posts">
+			<article class="recommended-posts__post">
+				<div class="recommended-posts__media">
+					<a
+						href="{{ module.post_1.link.url.href }}"
+						class="recommended-posts__post-img-link"
+					>
+						<img
+							class="recommended-posts__image"
+							src="{{ module.post_1.image.src|escape_url }}"
+							alt="{{ module.post_1.image.alt|escape_attr }}"
+							loading="lazy"
+							srcset="
+								{{ resize_image_url(module.post_1.image.src|escape_url, 600, 400) }} 600w,
+								{{ resize_image_url(module.post_1.image.src|escape_url, 900, 600) }} 900w,
+							"
+							sizes="
+								((min-width: 320px) and (max-width: 425px)) 600px,
+								900px,
+							"
+							{{ module.post_1.image.loading != 'disabled' ? 'loading="{{ module.post_1.image.loading }}"' : '' }}
+							height="400"
+							width="600"
+						>
+					</a>
+				</div>
+				<div class="recommended-posts__content">
+					<h3 class="recommended-posts__title">
+						<a href="{{ module.post_1.link.url.href }}" class="recommended-posts__post-link">
+							{{ module.post_1.title }}
+						</a>
+					</h3>
+					<div class="recommended-posts__description">
+						{{ module.post_1.description }}
+					</div>
+					<div class="recommended-posts__cta-wrapper">
+						<a class="recommended-posts__cta" href="{{ module.post_1.link.url.href }}">
+							Read More
+						</a>
+					</div>
+				</div>
+			</article>
+			<article class="recommended-posts__post">
+				<div class="recommended-posts__media">
+					<a
+						href="{{ module.post_2.link.url.href }}"
+						class="recommended-posts__post-img-link"
+					>
+						<img
+							class="recommended-posts__image"
+							src="{{ module.post_2.image.src|escape_url }}"
+							alt="{{ module.post_2.image.alt|escape_attr }}"
+							loading="lazy"
+							srcset="
+								{{ resize_image_url(module.post_2.image.src|escape_url, 600, 400) }} 600w,
+								{{ resize_image_url(module.post_2.image.src|escape_url, 900, 600) }} 900w,
+							"
+							sizes="
+								((min-width: 320px) and (max-width: 425px)) 600px,
+								900px,
+							"
+							{{ module.post_2.image.loading != 'disabled' ? 'loading="{{ module.post_2.image.loading }}"' : '' }}
+							height="400"
+							width="600"
+						>
+					</a>
+				</div>
+				<div class="recommended-posts__content">
+					<h3 class="recommended-posts__title">
+						<a href="{{ module.post_2.link.url.href }}" class="recommended-posts__post-link">
+							{{ module.post_2.title }}
+						</a>
+					</h3>
+					<div class="recommended-posts__description">
+						{{ module.post_2.description }}
+					</div>
+					<div class="recommended-posts__cta-wrapper">
+						<a class="recommended-posts__cta" href="{{ module.post_2.link.url.href }}">
+							Read More
+						</a>
+					</div>
+				</div>
+			</article>
+			<article class="recommended-posts__post">
+				<div class="recommended-posts__media">
+					<a
+						href="{{ module.post_3.link.url.href }}"
+						class="recommended-posts__post-img-link"
+					>
+						<img
+							class="recommended-posts__image"
+							src="{{ module.post_3.image.src|escape_url }}"
+							alt="{{ module.post_3.image.alt|escape_attr }}"
+							loading="lazy"
+							srcset="
+								{{ resize_image_url(module.post_3.image.src|escape_url, 600, 400) }} 600w,
+								{{ resize_image_url(module.post_3.image.src|escape_url, 900, 600) }} 900w,
+							"
+							sizes="
+								((min-width: 320px) and (max-width: 425px)) 600px,
+								900px,
+							"
+							{{ module.post_3.image.loading != 'disabled' ? 'loading="{{ module.post_3.image.loading }}"' : '' }}
+							height="400"
+							width="600"
+						>
+					</a>
+				</div>
+				<div class="recommended-posts__content">
+					<h3 class="recommended-posts__title">
+						<a href="{{ module.post_3.link.url.href }}" class="recommended-posts__post-link">
+							{{ module.post_3.title }}
+						</a>
+					</h3>
+					<div class="recommended-posts__description">
+						{{ module.post_3.description }}
+					</div>
+					<div class="recommended-posts__cta-wrapper">
+						<a class="recommended-posts__cta" href="{{ module.post_3.link.url.href }}">
+							Read More
+						</a>
+					</div>
+				</div>
+			</article>
+		</div>
+	</div>
+</section>
