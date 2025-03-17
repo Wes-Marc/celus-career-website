@@ -8,8 +8,10 @@ const cardsCarousel = {
 };
 
 createObserver(cardsCarousel.panel, cardsCarousel.slides);
-cardsCarousel.btnNextSlide.addEventListener("click", nextSlide);
-cardsCarousel.btnPreviousSlide.addEventListener("click", previousSlide);
+if (cardsCarousel.btnNextSlide || cardsCarousel.btnPreviousSlide) {
+    cardsCarousel.btnNextSlide.addEventListener("click", nextSlide);
+    cardsCarousel.btnPreviousSlide.addEventListener("click", previousSlide);
+}
 
 /* 
 Intersection Observer Config
