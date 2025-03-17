@@ -1,0 +1,35 @@
+<section class="our-values">
+	<div class="our-values__main-wrapper content-wrapper">
+		<div class="our-values__section-title-wrapper">
+			<p class="our-values__small-title">
+				{{ module.section_title.small_title }}
+			</p>
+			<h2 class="our-values__section-title h1">
+				{{ module.section_title.title }}
+			</h2>
+			<div class="our-values__section-description">
+				{{ module.section_title.description }}
+			</div>
+		</div>
+		<div class="our-values__values">
+			{% for value in module.values %}
+				<div class="our-values__value">
+					<div class="our-values__icon">
+						<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none"><rect x="1.87728" y="-0.0165783" width="15.1542" height="15.1679" rx="2.39092" transform="matrix(0.707107 -0.707107 0.719484 0.694509 0.964787 14.1348)" stroke="white" stroke-width="2.63185"/><rect width="8.89301" height="8.89986" rx="0.741369" transform="matrix(0.707107 -0.707107 0.719484 0.694509 6.74963 12.7579)" fill="white"/></svg>
+					</div>
+					<div class="our-values__content">
+						<h3 class="our-values__title">
+							{{ value.title }}
+						</h3>
+						<div class="our-values__description">
+							{{ value.description }}
+						</div>
+						<div class="our-values__description--hovered">
+							{{ value.description_hover }}
+						</div>
+					</div>
+				</div>
+			{% endfor %}
+		</div>
+	</div>
+</section>
