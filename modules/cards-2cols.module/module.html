@@ -131,17 +131,21 @@
 					<h2 class="cards-2cols__title--carousel">
 						{{ card.achievements.title }}
 					</h2>
-					<div class="cards-2cols__description--carousel">
-						{{ card.achievements.description }}
-					</div>
 					<div class="cards-2cols__media--carousel">
 						<button class="cards-2cols__left-control no-button" data-status="off">
 							<svg xmlns="http://www.w3.org/2000/svg" class="cards-2cols__ctrl-icon-left" width="22" height="29" viewBox="0 0 22 29" fill="none"><path d="M21.6672 1.99883L21.6672 27.0034C21.6664 27.2566 21.5966 27.5047 21.4652 27.7212C21.3339 27.9376 21.146 28.1141 20.9218 28.2317C20.6976 28.3493 20.4456 28.4035 20.1929 28.3885C19.9402 28.3736 19.6963 28.2899 19.4876 28.1467L1.42875 15.6444C0.680001 15.1262 0.680001 13.8788 1.42875 13.3592L19.4876 0.85695C19.6959 0.712236 19.9399 0.627372 20.193 0.611579C20.4462 0.595786 20.6988 0.649668 20.9234 0.76737C21.1481 0.885072 21.3362 1.06209 21.4673 1.2792C21.5985 1.49631 21.6676 1.7452 21.6672 1.99883Z" fill="#D9D9D9"/></svg>
 						</button>
-						<div class="cards-2cols__panel">
-							<ul class="cards-2cols__slides">
-								{% for slide in card.achievements.slides %}
-									<li class="cards-2cols__slide" data-navitemref="cards-2cols__nav-item-{{ loop.index }}">
+						<ul class="cards-2cols__slide-descriptions">
+							{% for slide in card.achievements.slides %}
+								<li class="cards-2cols__slide-description">
+									{{ slide.description }}
+								</li>
+							{% endfor %}
+						</ul>
+						<ul class="cards-2cols__slides">
+							{% for slide in card.achievements.slides %}
+								<li class="cards-2cols__slide" data-navitemref="cards-2cols__nav-item-{{ loop.index }}">
+									<div class="cards-2cols__slide-media">
 										<img
 											class="cards-2cols__slide-image"
 											src="{{ slide.image.src|escape_url }}"
@@ -158,10 +162,10 @@
 											height="680"
 											width="900"
 										>
-									</li>
-								{% endfor %}
-							</ul>
-						</div>
+									</div>
+								</li>
+							{% endfor %}
+						</ul>
 						<ul class="cards-2cols__navigation">
 							{% for slide in card.achievements.slides %}
 								<li class="cards-2cols__nav-item-{{ loop.index }}" data-active="false">

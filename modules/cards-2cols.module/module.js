@@ -3,6 +3,7 @@ const cardsCarousel = {
     slides: document.querySelectorAll(".cards-2cols__slide"),
     btnPreviousSlide: document.querySelector(".cards-2cols__left-control"),
     btnNextSlide: document.querySelector(".cards-2cols__right-control"),
+    currentDescription: document.querySelector(".cards-2cols__slide-description"),
     currentSlide: null,
     currentNavigation: document.querySelector("li[data-active]"),
 };
@@ -49,15 +50,23 @@ function createObserver(root, observedElement) {
 
 function nextSlide() {
     const next = cardsCarousel.currentSlide.nextElementSibling;
+    const nextDescription = cardsCarousel.currentDescription.nextElementSibling;
+
     if (next) {
         next.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        nextDescription.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        cardsCarousel.currentDescription = nextDescription;
     }
 }
 
 function previousSlide() {
     const previous = cardsCarousel.currentSlide.previousElementSibling;
+    const previousDescription = cardsCarousel.currentDescription.previousElementSibling;
+
     if (previous) {
         previous.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        previousDescription.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        cardsCarousel.currentDescription = previousDescription;
     }
 }
 

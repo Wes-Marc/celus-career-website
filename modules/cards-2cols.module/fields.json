@@ -270,16 +270,6 @@
                         "default": "Our Achievements"
                     },
                     {
-                        "name": "description",
-                        "label": "Description",
-                        "required": false,
-                        "locked": false,
-                        "type": "richtext",
-                        "inline_help_text": "",
-                        "help_text": "",
-                        "default": "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>"
-                    },
-                    {
                         "name": "slides",
                         "label": "Slides",
                         "required": false,
@@ -287,10 +277,20 @@
                         "occurrence": {
                             "min": 1,
                             "max": null,
-                            "sorting_label_field": null,
+                            "sorting_label_field": "cards.achievements.slides.image",
                             "default": 1
                         },
                         "children": [
+                            {
+                                "name": "description",
+                                "label": "Description",
+                                "required": false,
+                                "locked": false,
+                                "type": "richtext",
+                                "inline_help_text": "",
+                                "help_text": "",
+                                "default": "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>"
+                            },
                             {
                                 "name": "image",
                                 "label": "Image",
