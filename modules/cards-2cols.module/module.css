@@ -177,7 +177,7 @@
 /* #region CARD CAROUSEL */
 .cards-2cols__card--carousel {
     border-radius: 0.75rem;
-    padding: 2.5rem;
+    padding: 1.5rem;
 }
 @media screen and (min-width: 1023px) {
     .cards-2cols__card--carousel {
@@ -191,21 +191,11 @@
     color: var(--gray-950);
 }
 
-.cards-2cols__description--carousel p {
-    color: var(--gray-600);
-    margin-block-end: 1.5rem;
-}
-@media screen and (min-width: 767px) {
-    .cards-2cols__description--carousel p {
-        margin-block-end: 3rem;
-    }
-}
-
 .cards-2cols__media--carousel {
     display: grid;
     grid-template-columns: auto 2fr auto;
-    grid-template-rows: auto auto;
-    grid-template-areas: "ctrl-l panel ctrl-r""nav nav nav";
+    grid-template-rows: auto auto auto;
+    grid-template-areas: "desc desc desc""ctrl-l panel ctrl-r""nav nav nav";
     gap: 1.5rem 1rem;
 }
 @media screen and (min-width: 767px) {
@@ -214,16 +204,46 @@
     }
 }
 
-.cards-2cols__panel {
+.cards-2cols__slide-descriptions {
     display: flex;
-    flex-direction: column;
-    grid-area: panel;
-    overflow: hidden;
+    gap: 1.5rem;
+    grid-area: desc;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow-x: scroll;
+
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+
+.cards-2cols__slide-descriptions::-webkit-scrollbar {
+    display: none;
+}
+
+.cards-2cols__slide-description {
+    display: block;
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+}
+
+.cards-2cols__slide-description p {
+    color: var(--gray-600);
+    font-size: 0.875rem;
+    margin: 0;
+}
+@media screen and (min-width: 767px) {
+    .cards-2cols__slide-description p {
+        font-size: 1.25rem;
+    }
 }
 
 .cards-2cols__slides {
     display: flex;
     gap: 1.5rem;
+    grid-area: panel;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -240,10 +260,14 @@
 }
 
 .cards-2cols__slide {
-    aspect-ratio: 3 / 2;
+    display: block;
     flex: 1 0 100%;
-    line-height: 0;
     scroll-snap-align: start;
+}
+
+.cards-2cols__slide-media {
+    aspect-ratio: 3 / 2;
+    grid-area: image;
 }
 
 .cards-2cols__slide-image {
