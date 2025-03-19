@@ -54,15 +54,16 @@
 .footer__subnavigation-item {
     align-items: center;
     border-bottom: 1px solid var(--blue-brand);
-    display: flex;
-    justify-content: space-between;
+    display: block;
     padding-block: 1rem;
 }
 
 .footer__subnavigation-link {
+    align-items: center;
     color: var(--blue-brand);
-    display: block;
+    display: flex;
     font-size: 1.125rem;
+    justify-content: space-between;
     text-decoration: none;
     transition: all 0.3s;
 }
@@ -73,9 +74,13 @@
     transform: translate3d(8px, 0, 0.01px);
 }
 
-.footer__subnavigation-link:hover + .footer__subnavigation-icon path,
-.footer__subnavigation-link:focus + .footer__subnavigation-icon path {
+.footer__subnavigation-link:hover .footer__subnavigation-icon path,
+.footer__subnavigation-link:focus .footer__subnavigation-icon path {
     fill: var(--blue-200);
+}
+
+.footer__subnavigation-icon {
+    line-height: 0;
 }
 
 /* #endregion Wrapper Top */
