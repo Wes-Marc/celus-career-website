@@ -196,7 +196,6 @@
 }
 
 .hero__map-wrapper {
-    aspect-ratio: 16/9;
     grid-area: image;
     line-height: 0;
     margin-block-start: 2.5rem;
@@ -204,6 +203,7 @@
 }
 @media screen and (min-width: 1023px) {
     .hero__map-wrapper {
+        aspect-ratio: 16/9;
         margin-block-start: 0;
         width: 52rem;
     }
