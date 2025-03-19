@@ -102,12 +102,26 @@
 
 .locations__cta {
     align-items: center;
-    display: flex;
-    gap: 1rem;
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 1fr;
+    grid-template-areas: "cta";
+}
+
+.locations__cta :first-child {
+    grid-area: cta;
+    order: 1;
+}
+
+.locations__cta a {
+    display: block;
+    padding-inline-end: 2.875rem;
 }
 
 .locations__cta-icon {
     display: inline-block;
+    grid-area: cta;
+    justify-self: end;
     line-height: 0;
 }
 
