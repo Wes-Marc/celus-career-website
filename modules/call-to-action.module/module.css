@@ -101,7 +101,7 @@
 
 .call-to-action__mobile-cta {
     display: flex;
-    margin-block-start: 3rem;
+    margin-block-start: 1.5rem;
     text-align: center;
 }
 @media screen and (min-width: 1023px) {
@@ -117,7 +117,6 @@
 .call-to-action__mobile-cta a {
     color: var(--white);
     font-weight: 700;
-    text-decoration: none;
 }
 
 .call-to-action__media {
