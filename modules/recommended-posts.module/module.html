@@ -16,16 +16,16 @@
 							alt="{{ module.post_1.image.alt|escape_attr }}"
 							loading="lazy"
 							srcset="
-								{{ resize_image_url(module.post_1.image.src|escape_url, 600, 400) }} 600w,
-								{{ resize_image_url(module.post_1.image.src|escape_url, 900, 600) }} 900w,
+								{{ resize_image_url(module.post_1.image.src|escape_url, 640, 360) }} 640w,
+								{{ resize_image_url(module.post_1.image.src|escape_url, 960, 540) }} 960w,
 							"
 							sizes="
-								((min-width: 320px) and (max-width: 425px)) 600px,
-								900px,
+								((min-width: 320px) and (max-width: 425px)) 640px,
+								960px,
 							"
 							{{ module.post_1.image.loading != 'disabled' ? 'loading="{{ module.post_1.image.loading }}"' : '' }}
-							height="400"
-							width="600"
+							height="360"
+							width="640"
 						>
 					</a>
 				</div>
@@ -72,16 +72,16 @@
 							alt="{{ module.post_2.image.alt|escape_attr }}"
 							loading="lazy"
 							srcset="
-								{{ resize_image_url(module.post_2.image.src|escape_url, 600, 400) }} 600w,
-								{{ resize_image_url(module.post_2.image.src|escape_url, 900, 600) }} 900w,
+								{{ resize_image_url(module.post_2.image.src|escape_url, 640, 360) }} 640w,
+								{{ resize_image_url(module.post_2.image.src|escape_url, 960, 540) }} 960w,
 							"
 							sizes="
-								((min-width: 320px) and (max-width: 425px)) 600px,
-								900px,
+								((min-width: 320px) and (max-width: 425px)) 640px,
+								960px,
 							"
 							{{ module.post_2.image.loading != 'disabled' ? 'loading="{{ module.post_2.image.loading }}"' : '' }}
-							height="400"
-							width="600"
+							height="360"
+							width="640"
 						>
 					</a>
 				</div>
@@ -128,16 +128,16 @@
 							alt="{{ module.post_3.image.alt|escape_attr }}"
 							loading="lazy"
 							srcset="
-								{{ resize_image_url(module.post_3.image.src|escape_url, 600, 400) }} 600w,
-								{{ resize_image_url(module.post_3.image.src|escape_url, 900, 600) }} 900w,
+								{{ resize_image_url(module.post_3.image.src|escape_url, 640, 360) }} 640w,
+								{{ resize_image_url(module.post_3.image.src|escape_url, 960, 540) }} 960w,
 							"
 							sizes="
-								((min-width: 320px) and (max-width: 425px)) 600px,
-								900px,
+								((min-width: 320px) and (max-width: 425px)) 640px,
+								960px,
 							"
 							{{ module.post_3.image.loading != 'disabled' ? 'loading="{{ module.post_3.image.loading }}"' : '' }}
-							height="400"
-							width="600"
+							height="360"
+							width="640"
 						>
 					</a>
 				</div>
