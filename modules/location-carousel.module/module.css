@@ -39,7 +39,6 @@
 }
 
 .loc-carousel__slide {
-    aspect-ratio: 16/9;
     flex: 0 0 100%;
     display: grid;
     grid-template-columns: 1fr;
@@ -55,6 +54,7 @@
 }
 @media screen and (min-width: 1023px) {
     .loc-carousel__slide {
+        aspect-ratio: 16/9;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: 1fr 1fr;
         grid-template-areas: "top-l top-r" "bottom-l bottom-r";
@@ -124,16 +124,16 @@
 }
 
 .loc-carousel__slide-info {
-    background: var(--white);
+    background: rgba(255, 255, 255, 0.8);
     border-radius: 0.75rem;
     display: flex;
     flex-direction: column;
     gap: 0.875rem;
     grid-area: bottom;
+    height: fit-content;
     justify-self: center;
     margin-block-end: 2rem;
     margin-inline-start: -3rem;
-    max-height: fit-content;
     max-width: 80%;
     padding: 1rem;
     z-index: 1;
