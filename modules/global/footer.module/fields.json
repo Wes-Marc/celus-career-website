@@ -122,6 +122,37 @@
         "default": {}
     },
     {
+        "name": "logo_link",
+        "label": "Logo link",
+        "required": false,
+        "locked": false,
+        "children": [
+            {
+                "name": "link",
+                "label": "Link",
+                "required": false,
+                "locked": false,
+                "supported_types": ["EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG"],
+                "type": "link",
+                "inline_help_text": "",
+                "help_text": "",
+                "default": {
+                    "url": {
+                        "content_id": null,
+                        "type": "EXTERNAL",
+                        "href": ""
+                    },
+                    "open_in_new_tab": false,
+                    "no_follow": false
+                }
+            }
+        ],
+        "type": "group",
+        "inline_help_text": "",
+        "help_text": "",
+        "default": {}
+    },
+    {
         "name": "aditional_links",
         "label": "Aditional links",
         "required": false,
