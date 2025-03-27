@@ -2,19 +2,798 @@
   templateType: page
   isAvailableForNewContent: true
   label: Our Culture
-  screenshotPath: ../images/template-previews/pricing.png
+  screenshotPath: ../images/template-previews/our_culture.png
 -->
 {% extends "./layouts/base.html" %}
 
 {% block body %}
 {% dnd_area "dnd_area"
   label="Main section",
-  class="body-container body-container--pricing"
+  class="body-container body-container--our-culture"
 %}
 
-  {# Pricing #}
+  {# HERO #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "0px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "0px"
+      }
+    },
+    margin={
+      "default" : {
+        "top" : "88px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/hero",
+              offset=0,
+              width=12,
+              content={
+                "description" : '<p><span>At <a href=\"https://celus.io\" rel=\"noopener\" target=\"_blank\">CELUS</a>, we promote an inclusive culture where everyone is treated fairly and with respect, no matter their race, gender, age, or sexual orientation. We focus on maintaining a positive and safe working environment where everyone can grow. Celebrating special events and encouraging honesty and ethical conduct from management, we ensure that working here is not only rewarding but also fun.</span></p>',
+                "title" : "Our Culture"
+              },
+              media={
+                "img" : {
+                  "alt" : "hero_culture@3x2",
+                  "height" : 800,
+                  "loading" : "disabled",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/hero_culture@3x2.png",
+                  "width" : 1200
+                }
+              },
+              theme={
+                "accent_icon" : "lines_2",
+                "add_accent_icon" : true,
+                "filled" : true
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
-  {% include_dnd_partial path="../sections/pricing.html" %}
+  {# EMPLOYEES - CAROUSEL #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "0px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "40px"
+      }
+    },
+    margin={
+      "default" : {
+        "top" : "-40px"
+      },
+      "mobile" : {
+        "top" : "0px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/employees-carousel",
+              offset=0,
+              width=12,
+              slides=[ {
+                "content" : {
+                  "description" : '<p><span>“CELUS is a great place to work! Our team is smart, social and supportive. We have a team of very clever cookies working together to change electronics design. There’s this constant exchange of ideas, whether at the coffee machine, in our meeting rooms or hallways. We often catch up at lunch, over a game of table tennis or chess, or at one of the social events outside of work.“</span></p>'
+                  ,
+                  "employee_name" : "Adrian Makohon",
+                  "job" : "Senior Product Manager",
+                  "position" : "top-l"
+                },
+                "media" : {
+                  "image" : {
+                    "alt" : "adrian",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : 'https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/Employees/adrian@16x9.png',
+                    "width" : 1920
+                  }
+                }
+              }, {
+                "content" : {
+                  "description" : '<p><span>“The favorite part of my role is the autonomy to work independently and the trust of my peers and management when I propose changes or raise concerns. I enjoy being surrounded by smart people who are always ready to help and provide valuable insights when I encounter technical issues.<br><br>The company has supported my professional growth on different fronts. For example, when I expressed my interest in becoming a Tech Lead, my manager and peers offered exceptional assistance throughout the transition. I also appreciate how CELUS challenges me to bring creative solutions and integrate them into our current tech stack, creating a culture of innovation.”</span></p>',
+                  "employee_name" : "Heisson Willen Esteves Lima",
+                  "job" : "Tech Lead",
+                  "position" : "bottom-l"
+                },
+                "media" : {
+                  "image" : {
+                    "alt" : "heison",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : 'https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/Employees/heison@16x9.png',
+                    "width" : 1920
+                  }
+                }
+              }, {
+                "content" : {
+                  "description" : '<p><span>"I love working at CELUS, especially for it’s positive and creative atmosphere. Its incredible to be part of a team that genuinely values each person and is driven by impact. Knowing that my work contributes to innovative solutions and makes a real difference for our users and the company is truly rewarding."</span></p>',
+                  "employee_name" : "Carolina Giusti Tisott",
+                  "job" : "Customer Success Engineer",
+                  "position" : "top-r"
+                },
+                "media" : {
+                  "image" : {
+                    "alt" : "carolina",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : 'https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/Employees/carolina@16x9.png',
+                    "width" : 1920
+                  }
+                }
+              }, {
+                "content" : {
+                  "description" : '<p><span>"CELUS fosters a collaborative and innovative work environment. We encourage open dialogue, diverse perspectives, and teamwork across all departments. Our shared passion for electronics and commitment to making a positive impact drives our work. Management is supportive, approachable, and dedicated to creating a space for learning and growth."</span></p>',
+                  "employee_name" : "Mohammad Matin",
+                  "job" : "Technical Solutions Architect",
+                  "position" : "top-r"
+                },
+                "media" : {
+                  "image" : {
+                    "alt" : "mohammad",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : 'https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/Employees/mohammad@16x9.png',
+                    "width" : 1920
+                  }
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# CARDS - 2 COLS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/cards-2cols",
+              offset=0,
+              width=12,
+              cards=[ {
+                "achievements" : {
+                  "description" : "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>",
+                  "slides" : [ {
+                    "image" : {
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                    }
+                  } ],
+                  "title" : "Our Achievements"
+                },
+                "default" : {
+                  "add_footnote" : true,
+                  "footnote" : "*based on results of Great Place To Work survey 2024",
+                  "image" : {
+                    "alt" : "gptw_2025",
+                    "height" : 1364,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/gptw_2025.svg",
+                    "width" : 800
+                  },
+                  "title" : "<p>98% of our employees agree: CELUS is a Great Place To Work!*</p>"
+                },
+                "reviews" : {
+                  "image_1" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "image_2" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "text_1" : "<p>“Innovative start-up with very collaborative environment.”</p><p>“Dynamic and vibrant company.”</p>",
+                  "text_2" : "<p>“The work atmosphere is dynamic and motivating, with supportive colleagues and a positive environment that encourages growth.”</p><p>“I would highly recommend this company to anyone looking for a place to grow their career.”</p>"
+                },
+                "type" : "default",
+                "values" : {
+                  "description" : "<p>At CELUS, our values are the driving force behind everything we do, shaping our actions and decisions daily. They create a culture where innovation thrives, and our people are empowered, respected, and encouraged to grow.</p>",
+                  "image" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "title" : "Our Values"
+                }
+              }, {
+                "achievements" : {
+                  "description" : "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>",
+                  "slides" : [ {
+                    "image" : {
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                    }
+                  } ],
+                  "title" : "Our Achievements"
+                },
+                "default" : {
+                  "add_footnote" : true,
+                  "footnote" : "*based on results of Great Place To Work survey 2024",
+                  "image" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "title" : "<p>98%  of employees agreed that CELUS is a Great Place To Work!*</p>"
+                },
+                "reviews" : {
+                  "image_1" : {
+                    "alt" : "glassdoor_4_9_opt",
+                    "height" : 443,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/glassdoor_4_9_opt.svg",
+                    "width" : 1200
+                  },
+                  "image_2" : {
+                    "alt" : "kununu_badge_4_5",
+                    "height" : 115,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/kununu_badge_4_5.svg",
+                    "width" : 248
+                  },
+                  "text_1" : "<p>“Innovative start-up with very collaborative environment.”</p><p>“Dynamic and vibrant company.”</p>",
+                  "text_2" : "<p>“The work atmosphere is dynamic and motivating, with supportive colleagues and a positive environment that encourages growth.”</p><p>“I would highly recommend this company to anyone looking for a place to grow their career.”</p>"
+                },
+                "type" : "reviews",
+                "values" : {
+                  "description" : "<p>At CELUS, our values are the driving force behind everything we do, shaping our actions and decisions daily. They create a culture where innovation thrives, and our people are empowered, respected, and encouraged to grow.</p>",
+                  "image" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "title" : "Our Values"
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# AWARDS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/awards",
+              offset=0,
+              width=12,
+              awards=[ {
+                "description" : "<p>As one of Germany’s Best Workplaces in IT & Communication, CELUS is committed to fostering a thriving workplace culture.</p>",
+                "image" : {
+                  "alt" : "best_employer_2025",
+                  "height" : 227,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/best_employer_2025.svg",
+                  "width" : 227
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+  
+  {# OUR VALUES #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/our-values",
+              offset=0,
+              width=12,
+              values=[ {
+                "description" : "<p>We learn and explore new solutions on a daily basis, driving growth and success.</p>",
+                "description_hover" : "<p>All our employees are encouraged to satisfy their curiosity and learn through provided online learning platforms, workshops, trainings or language courses.</p>",
+                "title" : "Be curious"
+              }, {
+                "description" : "<p><span>We act with integrity, doing the right thing even when faced with difficult decisions.</span></p>",
+                "description_hover" : "<p><span>We established a clear code of conduct for ethical behavior and an anonymous system for employees to safely report unethical actions without fear of retaliation.</span></p>",
+                "title" : "Preserve integrity"
+              }, {
+                "description" : "<p><span>We take care of the environment and strive for choosing the most sustainable option available.</span></p>",
+                "description_hover" : "<p><span>We minimize our environmental impact by choosing eco-friendly suppliers, promoting sustainable commuting, offsetting business trip emissions, and maintaining an all-electric fleet of CELUS vehicles.</span></p>",
+                "title" : "Protect the environment"
+              }, {
+                "description" : "<p><span>We communicate in an open and transparent way and include every party involved.</span></p>",
+                "description_hover" : "<p><span>We encourage open feedback through 360° reviews, team meetings, 1:1s, and monthly all-hands sessions to keep everyone informed. Anonymous input is also welcomed via pulse surveys or postbox.</span></p>",
+                "title" : "Communicate openly"
+              }, {
+                "description" : "<p><span>We take responsibility and find a way to get the job done.</span></p>",
+                "description_hover" : "<p><span>We promote proactive idea sharing and project ownership, fostering support, celebrating successes and giving feedback through our monthly Kudos board, which highlights achievements and growth.</span></p>",
+                "title" : "Take ownership"
+              }, {
+                "description" : "<p><span>We value each person’s uniqueness and embrace diversity, which boosts creativity and innovation.</span></p>",
+                "description_hover" : "<p><span>We champion diversity through inclusive hiring and interviewer training as an equal-opportunity employer. We celebrate cultural diversity with events where employees share their traditions and insights.</span></p>",
+                "title" : "Embrace diversity"
+              }, {
+                "description" : "<p><span>We are agile, adapt to new conditions, and think outside of the box.</span></p>",
+                "description_hover" : "<p><span>We provide flexible hours and remote work options to support work-life balance. Our product development follows agile practices like stand-ups, sprints, and retrospectives for swift adaptation.</span></p>",
+                "title" : "Be flexible"
+              }, {
+                "description" : "<p><span>We make deliberate decisions, balancing speed with time to assess long-term impacts.</span></p>",
+                "description_hover" : "<p>Our leaders use an evidence-based approach to decisions, carefully evaluating their impact, especially in shaping the company’s direction, handling difficult conversations, and planning employee development.</p>",
+                "title" : "Decide consciously"
+              }, {
+                "description" : "<p><span>We treat everyone with empathy and tolerance, mindful of how our actions affect others.</span></p>",
+                "description_hover" : "<p><span>With a multinational team, we foster an inclusive environment through policies on respect and behavior. We also reinforce this with company-wide workshops on intercultural communication.</span></p>",
+                "title" : "Be respectful"
+              }, {
+                "description" : "<p><span>We encourage sharing ideas and opinions, involving the best-informed person in decisions.</span></p>",
+                "description_hover" : "<p><span>We create opportunities for all employees to contribute ideas on product and strategy through forums and discussions, giving every team member a voice and visibility.</span></p>",
+                "title" : "Contribute actively"
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# CALL TO ACTION SECTION #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/call-to-action",
+              offset=0,
+              width=12,
+              call_action_content={
+                "cta" : "187465223347",
+                "description" : "<p><span>Discover the benefits of working at <a href=\"https://celus.io\" rel=\"noopener\" target=\"_blank\">CELUS</a></span></p>",
+                "title" : "Want to learn about what we offer?"
+              },
+              call_action_theme={
+                "theme" : "white"
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# RECOMENDED POSTS #}
+  {% dnd_section
+    background_color="rgba(255, 255, 255, 1)",
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row %}
+        {% dnd_module
+          path="/celus/themes/rh-website/modules/section-title",
+          offset=0,
+          width=12,
+          section_title_content={
+            "description" : "<p><span>Our culture thrives through meaningful connections and shared experiences! Our regular team events, from exciting Off-site events abroad to festive celebrations and vibrant summer and winter parties, are designed to bring us closer together as a team. We also prioritize well-being with running events and mental health afternoons and celebrate every team member's milestones, including anniversaries and birthdays. By fostering collaboration and camaraderie, </span><span>we create an environment where everyone is valued and empowered to succeed together.</span></p>",
+            "small_title" : "our blog",
+            "title" : "Culture In Action"
+          }
+        %}
+        {% end_dnd_module %}
+      {% end_dnd_row %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "80px"
+            },
+            "mobile" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "40px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/recommended-posts",
+              offset=0,
+              width=12,
+              post_1={
+                "description" : "<p><span>We are incredibly proud to announce that CELUS has once again received two prestigious awards. For the second consecutive year, we have been recognized as a Great Place To Work.</span></p>",
+                "image" : {
+                  "alt" : "HR_Awards",
+                  "height" : 1800,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/HR_Awards.png",
+                  "width" : 3200
+                },
+                "link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : true,
+                  "url" : {
+                    "href" : "https://www.celus.io/blog/discover-what-makes-celus-a-great-place-to-work",
+                    "type" : "EXTERNAL"
+                  }
+                },
+                "title" : "Discover What Makes CELUS a Great Place to Work"
+              },
+              post_2={
+                "description" : "<p><span>Discover CELUS' 2024 offsite: from insightful workshops on communication to city tours, it was all about connecting, learning and having…</span></p>",
+                "image" : {
+                  "alt" : "Blog_02",
+                  "height" : 1080,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/Blog_02.jpg",
+                  "width" : 1920
+                },
+                "link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : true,
+                  "url" : {
+                    "href" : "https://www.celus.io/blog/barcelona-bound-innovation-meets-team-spirit",
+                    "type" : "EXTERNAL"
+                  }
+                },
+                "title" : "Barcelona Bound:Innovation Meets TeamSpirit"
+              },
+              post_3={
+                "description" : "<p><span>&nbsp;</span>CELUS<span>, developer of the leading AI-assisted electronics design platform used by developers and engineers globally, announced today it has opened a new commercial headquarters in Austin, TX to better support electronics component suppliers and technology product manufacturers in North America.</span></p>",
+                "image" : {
+                  "alt" : "Texas_02_1200x628-2",
+                  "height" : 628,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Culture/Texas_02_1200x628-2.jpg",
+                  "width" : 1200
+                },
+                "link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : true,
+                  "url" : {
+                    "href" : "https://www.celus.io/blog/austin-hq",
+                    "type" : "EXTERNAL"
+                  }
+                },
+                "title" : "CELUS Opens Austin HQ to meet the needs of Component Suppliers"
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
 {% end_dnd_area %}
 {% endblock body %}
