@@ -2,7 +2,7 @@
   templateType: page
   isAvailableForNewContent: true
   label: Home
-  screenshotPath: ../images/template-previews/home.png
+  screenshotPath: ../images/template-previews/homepage.png
 -->
 {% extends "./layouts/base.html" %}
 
@@ -16,49 +16,982 @@
 %}
 
   {# Hero banner #}
-
-  {% include_dnd_partial path="../sections/hero-banner.html" %}
-
-  {# Two column image right #}
-
-  {% include_dnd_partial path="../sections/multi-row-content.html" %}
-
-  {# Two column image left #}
-
   {% dnd_section
-    background_color="#f8fafc",
-    vertical_alignment="MIDDLE"
+    padding={
+      "default" : {
+        "bottom" : "0px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "0px"
+      }
+    },
+    margin={
+      "default" : {
+        "top" : "88px"
+      }
+    },
+    full_width=true
   %}
-    {% dnd_module
-      path="@hubspot/linked_image",
-      img={
-        "alt": "Stock placeholder image with grayscale geometrical mountain landscape",
-        "loading": "lazy",
-        "max_height": 451,
-        "max_width": 605,
-        "size_type": "auto_custom_max",
-        "src": get_asset_url("../images/grayscale-mountain.png")
-      },
+    {% dnd_column
       offset=0,
-      width=6
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
     %}
-    {% end_dnd_module %}
-    {% dnd_module
-      path="@hubspot/rich_text",
-      html="<h2>Provide more details here.</h2><p>Use text and images to tell your company’s story. Explain what makes your product or service extraordinary.</p>"
-      offset=6,
-      width=6
-    %}
-    {% end_dnd_module %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/hero",
+              offset=0,
+              width=12,
+              content={
+                "description" : "<p>Become part of our dynamic team where innovation, passion, and collaboration drive everything we do. At <a href=\"https://www.celus.io\" rel=\"noopener\" target=\"_blank\">CELUS</a>, you’ll work in a supportive, fast-paced environment that values your unique insights and empowers you to make an impact. Join us on an exciting journey where your career growth, ideas, and contributions truly matter.</p>",
+                "title" : "Be Part Of CELUS"
+              },
+              media={
+                "img" : {
+                  "alt" : "hero_home@3x2",
+                  "height" : 800,
+                  "loading" : "disabled",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/hero_home@3x2.png",
+                  "width" : 1200
+                }
+              },
+              theme={
+                "accent_icon" : "lines_2",
+                "add_accent_icon" : true,
+                "filled" : true
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
   {% end_dnd_section %}
 
-  {# Call to action #}
+  {# VIDEO #}
+  {% dnd_section
+    background_color="rgba(255, 255, 255, 1)",
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row %}
+        {% dnd_module
+          path="/celus/themes/rh-website/modules/section-title",
+          offset=0,
+          width=12,
+          section_title_content={
+            "description" : "<p><span>Discover more about our product! Our CELUS Design Platform simplifies the circuit design process, allowing engineers to focus on what truly matters. Work smarter and embrace the future of circuit design today.</span></p>",
+            "small_title" : "about us",
+            "title" : "What We Do"
+          }
+        %}
+        {% end_dnd_module %}
+      {% end_dnd_row %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "80px"
+            },
+            "mobile" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "40px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/video",
+              offset=0,
+              width=12,
+              video_media={
+                "video" : {
+                  "height" : 1080,
+                  "player_id" : 177315231056,
+                  "player_type" : "hsvideo2",
+                  "width" : 1920
+                }
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
-  {% include_dnd_partial path="../sections/call-to-action.html" %}
+  {# IMAGE - ROW #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/image-row",
+              offset=0,
+              width=12,
+              images=[ {
+                "img" : {
+                  "alt" : "image-row-1",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/image-row-1.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "image-row-2",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/image-row-2.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "image-row-3@1080x1080",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/image-row-3@1080x1080.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "image-row-4",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/image-row-4.png",
+                  "width" : 1080
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
-  {# Three column image with text #}
+  {# OUR STORY #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/our-story",
+              offset=0,
+              width=12,
+              our_story_content={
+                "cta" : "187468062824",
+                "description" : "<p>It all began in Munich’s innovation hub at the Technical University of Munich’s incubator. This is where the three founders of CELUS (formerly Contunity) all came together for the first time in 2018. Since then, co-founders Tobias Pohl, Alexander Pohl, and André Alcalde have built CELUS from the ground up.</p>\\n<p>In 2023, CELUS expanded by opening a tech hub in Porto, Portugal, followed by the launch of a commercial hub in Austin, Texas, in 2024. With over 100 employees across three locations, CELUS is on a mission to revolutionize the electronics industry.</p>"
+              },
+              our_story_media={
+                "image" : {
+                  "alt" : "founders",
+                  "height" : 1064,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/founders.png",
+                  "width" : 1466
+                }
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
-  {% include_dnd_partial path="../sections/multi-column-content.html" %}
+  {# CARDS - 2 COLS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/cards-2cols",
+              offset=0,
+              width=12,
+              cards=[ {
+                "achievements" : {
+                  "description" : "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>",
+                  "slides" : [ {
+                    "image" : {
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                    }
+                  } ],
+                  "title" : "Our Achievements"
+                },
+                "default" : {
+                  "add_footnote" : true,
+                  "footnote" : "*based on results of Great Place To Work survey 2024",
+                  "image" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "title" : "<p>98%  of employees agreed that CELUS is a Great Place To Work!*</p>"
+                },
+                "reviews" : {
+                  "image_1" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "image_2" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "text_1" : "<p>“Innovative start-up with very collaborative environment.”</p><p>“Dynamic and vibrant company.”</p>",
+                  "text_2" : "<p>“The work atmosphere is dynamic and motivating, with supportive colleagues and a positive environment that encourages growth.”</p><p>“I would highly recommend this company to anyone looking for a place to grow their career.”</p>"
+                },
+                "type" : "values",
+                "values" : {
+                  "cta" : "187460330302",
+                  "description" : "<p>At CELUS, our values are the driving force behind everything we do, shaping our actions and decisions daily. They create a culture where innovation thrives, and our people are empowered, respected, and encouraged to grow.</p>",
+                  "image" : {
+                    "alt" : "our_values_photo@3x2",
+                    "height" : 680,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/our_values_photo@3x2.png",
+                    "width" : 1020
+                  },
+                  "title" : "Our Values"
+                }
+              }, {
+                "achievements" : {
+                  "description" : "<p>We have been certified as a Great Place to Work for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>",
+                  "slides" : [ {
+                    "description" : "<p>We have been certified as a <strong>Great Place to Work</strong> for the second consecutive year, highlighting our commitment to creating a flexible, inclusive, and supportive work environment.</p>",
+                    "image" : {
+                      "alt" : "gptw_2025",
+                      "height" : 1364,
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/gptw_2025.svg",
+                      "width" : 800
+                    }
+                  }, {
+                    "description" : "<p><span>CELUS has proudly received the <strong>Kununu Top Company 2025</strong> award, marking the fourth consecutive year of recognition for our positive workplace culture and employee satisfaction.</span></p>",
+                    "image" : {
+                      "alt" : "top_company_2025_opt",
+                      "height" : 791,
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/top_company_2025_opt.svg",
+                      "width" : 593
+                    }
+                  }, {
+                    "description" : "<p><span>In 2023, CELUS was awarded the <strong>LinkedIn Top Startups Germany</strong> award, recognizing it as one of the most promising and innovative startups in the country.</span></p>",
+                    "image" : {
+                      "alt" : "linkedin_top_startups",
+                      "height" : 380,
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/linkedin_top_startups.svg",
+                      "width" : 380
+                    }
+                  }, {
+                    "description" : "<p><span>We are proud to be among <strong>Germany’s top IT &amp; Communication employers</strong>, reaffirming our commitment to an outstanding workplace culture that helps employees thrive every day.</span></p>",
+                    "image" : {
+                      "alt" : "best_employer_2025",
+                      "height" : 227,
+                      "loading" : "lazy",
+                      "size_type" : "auto",
+                      "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/best_employer_2025.svg",
+                      "width" : 227
+                    }
+                  } ],
+                  "title" : "Our Achievements"
+                },
+                "default" : {
+                  "add_footnote" : true,
+                  "footnote" : "*based on results of Great Place To Work survey 2024",
+                  "image" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "title" : "<p>98%  of employees agreed that CELUS is a Great Place To Work!*</p>"
+                },
+                "reviews" : {
+                  "image_1" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "image_2" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "text_1" : "<p>“Innovative start-up with very collaborative environment.”</p><p>“Dynamic and vibrant company.”</p>",
+                  "text_2" : "<p>“The work atmosphere is dynamic and motivating, with supportive colleagues and a positive environment that encourages growth.”</p><p>“I would highly recommend this company to anyone looking for a place to grow their career.”</p>"
+                },
+                "type" : "achievements",
+                "values" : {
+                  "description" : "<p>At CELUS, our values are the driving force behind everything we do, shaping our actions and decisions daily. They create a culture where innovation thrives, and our people are empowered, respected, and encouraged to grow.</p>",
+                  "image" : {
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/raw_assets/public/celus/themes/rh-website/images/grayscale-mountain.png"
+                  },
+                  "title" : "Our Values"
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# OPEN POSITIONS #}
+  {% dnd_section
+    background_color="rgba(255, 255, 255, 1)",
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row %}
+        {% dnd_module
+          path="/celus/themes/rh-website/modules/section-title",
+          offset=0,
+          width=12,
+          section_title_content={
+            "description" : "",
+            "small_title" : "opportunities",
+            "title" : "Join Us At CELUS"
+          }
+        %}
+        {% end_dnd_module %}
+      {% end_dnd_row %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "80px"
+            },
+            "mobile" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "40px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/open-positions",
+              offset=0,
+              width=12
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# CALL TO ACTION SECTION #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/call-to-action",
+              offset=0,
+              width=12,
+              call_action_content={
+                "cta" : "187463324526",
+                "description" : "<p><span>Discover more about our hiring process, get practical tips on interview preparation, and explore the attractive benefits we offer</span></p>",
+                "title" : "Want to learn about how we hire?"
+              },
+              call_action_theme={
+                "align" : true
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# REVIEWS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/reviews",
+              offset=0,
+              width=12,
+              logos=[ {
+                "add_img_link" : false,
+                "add_script" : false,
+                "image" : {
+                  "alt" : "glassdoor_4_9_opt",
+                  "height" : 443,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/glassdoor_4_9_opt.svg",
+                  "width" : 1200
+                },
+                "img_link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : false,
+                  "url" : {
+                    "href" : "",
+                    "type" : "EXTERNAL"
+                  }
+                }
+              }, {
+                "add_img_link" : false,
+                "add_script" : false,
+                "image" : {
+                  "alt" : "gptw_2025",
+                  "height" : 1364,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/gptw_2025.svg",
+                  "width" : 800
+                },
+                "img_link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : false,
+                  "url" : {
+                    "href" : "",
+                    "type" : "EXTERNAL"
+                  }
+                }
+              }, {
+                "add_img_link" : false,
+                "add_script" : false,
+                "image" : {
+                  "alt" : "best_employer_2025",
+                  "height" : 227,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/best_employer_2025.svg",
+                  "width" : 227
+                },
+                "img_link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : false,
+                  "url" : {
+                    "href" : "",
+                    "type" : "EXTERNAL"
+                  }
+                }
+              }, {
+                "add_img_link" : false,
+                "add_script" : false,
+                "image" : {
+                  "alt" : "top_company_2025_opt",
+                  "height" : 791,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Badges/top_company_2025_opt.svg",
+                  "width" : 593
+                },
+                "img_link" : {
+                  "no_follow" : false,
+                  "open_in_new_tab" : false,
+                  "url" : {
+                    "href" : "",
+                    "type" : "EXTERNAL"
+                  }
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# LOCATIONS - CAROUSEL #}
+  {% dnd_section
+    background_color="rgba(255, 255, 255, 1)",
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row %}
+        {% dnd_module
+          path="/celus/themes/rh-website/modules/section-title",
+          offset=0,
+          width=12,
+          section_title_content={
+            "description" : "",
+            "small_title" : "geography",
+            "title" : "Our Locations"
+          }
+        %}
+        {% end_dnd_module %}
+      {% end_dnd_row %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "80px"
+            },
+            "mobile" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "40px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/location-carousel",
+              offset=0,
+              width=12,
+              locations_theme={
+                "add_scroll_animation" : true
+              },
+              slides=[ {
+                "add_icon" : true,
+                "content" : {
+                  "cta" : "187463324550",
+                  "description" : '<p><span>Munich is also called ‘Capital city of the hearts’, which is where our head office can be found, about 10 minutes away from the city center of this young, vibrant yet traditional town.</span></p>',
+                  "title" : "MUNICH"
+                },
+                "icon" : "icon-1",
+                "media" : {
+                  "image" : {
+                    "alt" : "munich16x9",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/munich16x9.png",
+                    "width" : 1920
+                  }
+                }
+              }, {
+                "add_icon" : true,
+                "content" : {
+                  "cta" : "187463324550",
+                  "description" : '<p><span>In Porto, our office is situated in a lively, dynamic area known for its thriving startup scene and rich cultural diversity. It’s an ideal spot that blends the energy of the local business community with the convenience of a central location.</span></p>',
+                  "title" : "PORTO"
+                },
+                "icon" : "icon-2",
+                "media" : {
+                  "image" : {
+                    "alt" : "porto16x9",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/porto16x9.png",
+                    "width" : 1920
+                  }
+                }
+              }, {
+                "add_icon" : true,
+                "content" : {
+                  "cta" : "187463324550",
+                  "description" : '<p><span>Our office is located in the bustling city of Austin, Texas, a dynamic hub for both creativity and technology. Known as \"Silicon Hills,\" Austin is home to a booming IT and tech industry, attracting innovative startups and established tech giants alike.</span></p>',
+                  "title" : "AUSTIN"
+                },
+                "icon" : "icon-3",
+                "media" : {
+                  "image" : {
+                    "alt" : "austin16x9",
+                    "height" : 1080,
+                    "loading" : "lazy",
+                    "size_type" : "auto",
+                    "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Homepage/austin16x9.png",
+                    "width" : 1920
+                  }
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
 {% end_dnd_area %}
 {% endblock body %}
