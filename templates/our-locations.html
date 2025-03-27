@@ -2,19 +2,696 @@
   templateType: page
   isAvailableForNewContent: true
   label: Our Locations
-  screenshotPath: ../images/template-previews/contact.png
+  screenshotPath: ../images/template-previews/locations.png
 -->
 {% extends "./layouts/base.html" %}
 
 {% block body %}
 {% dnd_area "dnd_area"
   label="Main section",
-  class="body-container body-container--contact"
+  class="body-container body-container--locations"
 %}
 
-  {# Cards #}
+  {# HERO #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "0px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "0px"
+      }
+    },
+    margin={
+      "default" : {
+        "top" : "88px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/hero",
+              offset=0,
+              width=12,
+              content={
+                "description" : "<p><span>The journey began at the innovation hub of the Technical University of Munich in 2018, where we laid the foundation for our vision of revolutionizing electronics design automation. Since then, we expanded in 2023 by launching our first tech hub in Porto, Portugal, followed by the opening of a commercial hub in Austin, Texas, in 2024.</span></p>",
+                "title" : "Our Locations"
+              },
+              media={
+                "use_map" : true
+              },
+              theme={
+                "filled" : true
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
-  {% include_dnd_partial path="../sections/cards.html" %}
+  {# LOCATIONS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/locations",
+              offset=0,
+              width=12,
+              content={
+                "cta_1" : "187464379736",
+                "cta_2" : "187468063089",
+                "description" : "<p><span>Munich is a vibrant city that seamlessly blends modern innovation with deep-rooted Bavarian traditions. Known for its historic architecture, world-class museums, and lively beer gardens, it offers a unique cultural experience in the heart of Germany.</span></p>\\n<p><span> <br>Our head office is conveniently located just a 10-minute drive from the city center in the Newton building, featuring an open-plan layout that encourages direct communication and collaboration across all departments.</span></p>\\n<p><span> <br>CELUS employees also make the most of the in-house canteen for shared team lunches.</span></p>",
+                "title" : "Munich"
+              },
+              media={
+                "image" : {
+                  "alt" : "munich",
+                  "height" : 1216,
+                  "loading" : "disabled",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/munich.png",
+                  "width" : 834
+                }
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# IMAGE - ROW #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/image-row",
+              offset=0,
+              width=12,
+              images=[ {
+                "img" : {
+                  "alt" : "munich_1",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Munich/munich_1.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_2",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Munich/office_2.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_3",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Munich/office_3.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_4",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Munich/office_4.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_5",
+                  "height" : 1080,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Munich/office_5.png",
+                  "width" : 1080
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# LOCATIONS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/locations",
+              offset=0,
+              width=12,
+              content={
+                "cta_1" : "187468063119",
+                "cta_2" : "187468063134",
+                "description" : "<p><span>Our office location offers excellent public transport connections, being close to Casa da Música and Carolina Michaelis, making it easily accessible from all parts of the city.</span></p>\\n<p><span> <br>The office’s open layout promotes both collaboration and creativity, while the informal, relaxed vibe makes it a comfortable place to work.</span></p>\\n<p><span> <br>With snacks and ice cream always on hand for a quick treat, our shared enjoyment and strong team spirit foster a welcoming and supportive atmosphere. </span><span></span><span>Potential candidates will enjoy the mix of productive workspaces and social areas, along with the chance to join a growing, dynamic company within a vibrant community.</span></p>",
+                "title" : "Porto"
+              },
+              locations_theme={
+                "theme" : "white"
+              },
+              media={
+                "image" : {
+                  "alt" : "porto",
+                  "height" : 1216,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/porto.png",
+                  "width" : 834
+                }
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# IMAGE - ROW #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/image-row",
+              offset=0,
+              width=12,
+              images=[ {
+                "img" : {
+                  "alt" : "office_por_1",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Porto/office_por_1.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_por_2",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Porto/office_por_2.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_por_3",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Porto/office_por_3.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_por_4",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Porto/office_por_4.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_por_5",
+                  "height" : 1080,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Porto/office_por_5.png",
+                  "width" : 1080
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# LOCATIONS #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/locations",
+              offset=0,
+              width=12,
+              content={
+                "cta_1" : "187464379767",
+                "cta_2" : "187468063156",
+                "description" : "<p>Austin is a dynamic hub known for its thriving tech industry, creative spirit, and diverse cultural offerings. Often referred to as \"Silicon Hills,\" Austin attracts innovative startups and major tech giants alike, while also standing out as the \"Live Music Capital of the World.\" It’s a unique blend of laid-back charm and bustling urban energy, making it an exciting place for both work and play.</p>\\n<p><br>Our office is located at the Congress Ave. in downtown Austin, this prime address sits in the heart of the city’s bustling business district. Surrounded by skyscrapers and just a short walk from Lady Bird Lake, the location offers convenient access to dining, entertainment, and Austin’s famous cultural attractions.</p>",
+                "title" : "Austin"
+              },
+              media={
+                "image" : {
+                  "alt" : "austin-1",
+                  "height" : 1216,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/austin-1.png",
+                  "width" : 835
+                }
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# IMAGE - ROW #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/image-row",
+              offset=0,
+              width=12,
+              images=[ {
+                "img" : {
+                  "alt" : "office_aus_1",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Austin/office_aus_1.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_aus_2",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Austin/office_aus_2.png",
+                  "width" : 1080
+                }
+              }, {
+                "img" : {
+                  "alt" : "office_aus_3",
+                  "height" : 1080,
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/Offices/Austin/office_aus_3.png",
+                  "width" : 1080
+                }
+              } ]
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
+
+  {# CALL TO ACTION SECTION #}
+  {% dnd_section
+    padding={
+      "default" : {
+        "bottom" : "40px",
+        "left" : "0px",
+        "right" : "0px",
+        "top" : "40px"
+      },
+      "mobile" : {
+        "bottom" : "20px",
+        "top" : "20px"
+      }
+    },
+    full_width=true
+  %}
+    {% dnd_column
+      offset=0,
+      width=12,
+      padding={
+        "default" : {
+          "bottom" : "0px",
+          "left" : "0px",
+          "right" : "0px",
+          "top" : "0px"
+        }
+      }
+    %}
+      {% dnd_row
+        padding={
+          "default" : {
+            "bottom" : "0px",
+            "left" : "0px",
+            "right" : "0px",
+            "top" : "0px"
+          }
+        }
+      %}
+        {% dnd_column
+          offset=0,
+          width=12,
+          padding={
+            "default" : {
+              "bottom" : "0px",
+              "left" : "0px",
+              "right" : "0px",
+              "top" : "0px"
+            }
+          }
+        %}
+          {% dnd_row %}
+            {% dnd_module
+              path="/celus/themes/rh-website/modules/call-to-action",
+              offset=0,
+              width=12,
+              call_action_content={
+                "add_mobile_cta" : true,
+                "cta" : "187468063021",
+                "description" : "<p><span>Discover how to significantly reduce the time <br>and effort required to design electronic circuits and PCBs</span></p>",
+                "mobile_cta" : "187464379705",
+                "title" : "Explore CELUS Design Platform"
+              },
+              call_action_media={
+                "image" : {
+                  "alt" : "design_platform",
+                  "height" : 539,
+                  "loading" : "lazy",
+                  "size_type" : "auto",
+                  "src" : "https://46341016.fs1.hubspotusercontent-na1.net/hubfs/46341016/RH-Website/Our%20Locations/design_platform.png",
+                  "width" : 920
+                }
+              }
+            %}
+            {% end_dnd_module %}
+          {% end_dnd_row %}
+        {% end_dnd_column %}
+      {% end_dnd_row %}
+    {% end_dnd_column %}
+  {% end_dnd_section %}
 
 {% end_dnd_area %}
 {% endblock body %}
