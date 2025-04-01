@@ -219,7 +219,7 @@
 }
 
 .loc-carousel__nav-icon {
-    background: var(--gray-200);
+    background: var(--white);
     border-radius: 1.25rem;
     display: inline-block;
     height: 0.5rem;
@@ -228,7 +228,7 @@
 }
 
 .loc-carousel__navigation [data-active="true"] .loc-carousel__nav-icon {
-    background: var(--gray-600);
+    background: var(--blue-200);
 }
 
 .loc-carousel__left-control {
@@ -250,7 +250,7 @@
 .loc-carousel__left-control:focus svg path,
 .loc-carousel__right-control:hover svg path,
 .loc-carousel__right-control:focus svg path {
-    fill: var(--gray-600);
+    fill: var(--blue-200);
 }
 
 .loc-carousel__right-control {
