@@ -54,16 +54,16 @@
 								src="{{ step.image.src|escape_url }}"
 								alt="{{ step.image.alt|escape_attr }}"
 								srcset="
-									{{ resize_image_url(step.image.src|escape_url, 600, 450) }} 600w,
-									{{ resize_image_url(step.image.src|escape_url, 800, 600) }} 800w,
+									{{ resize_image_url(step.image.src|escape_url, 600, 400) }} 600w,
+									{{ resize_image_url(step.image.src|escape_url, 900, 600) }} 900w,
 								"
 								sizes="
 									((min-width: 320px) and (max-width: 425px)) 600px,
-									800px
+									900px
 									"
 								{{ step.image.loading != 'disabled' ? 'loading="{{ step.image.loading }}"' : '' }}
 								height="600"
-								width="800"
+								width="900"
 							>
 						</div>
 						<div class="interview__content">
