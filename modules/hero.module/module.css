@@ -11,6 +11,10 @@
     }
 }
 
+.hero::before {
+    filter: brightness(0.4);
+}
+
 .hero__main-wrapper {
     display: grid;
     grid-template-columns: 1fr;
@@ -149,6 +153,10 @@
 /* #region Module Theme */
 .hero--filled {
     background: var(--blue-300);
+}
+
+.hero--filled::before {
+    filter: none;
 }
 
 .hero--filled .hero__title,
