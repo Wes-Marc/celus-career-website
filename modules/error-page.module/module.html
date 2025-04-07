@@ -1,0 +1,45 @@
+<section class="error">
+	<div class="error__main-wrapper content-wrapper">
+		<div class="error__image-wrapper">
+			<img
+				src="{{ get_asset_url('/celus/themes/hr-website/images/error.png') }}"
+				alt=""
+				class="error__image"
+				srcset="
+					{{ resize_image_url(get_asset_url('/celus/themes/hr-website/images/error.png')|escape_url, 640, 360) }} 640w,
+					{{ resize_image_url(get_asset_url('/celus/themes/hr-website/images/error.png')|escape_url, 854, 480) }} 854w,
+					{{ resize_image_url(get_asset_url('/celus/themes/hr-website/images/error.png')|escape_url, 960, 540) }} 960w
+				"
+				sizes="
+					((min-width: 320px) and (max-width: 425px)) 640px,
+					((min-width: 426px) and (max-width: 768px)) 854px,
+					960px
+				"
+				height="540"
+				width="960"
+			>
+		</div>
+		<div class="error__content">
+			{% if module.error_code is equalto '404' %}
+				<h1 class="error__title">
+					Error 404: We can't seem to find the page you're looking for.
+				</h1>
+				<div class="error__description">
+					<p>It looks like the page you’re trying to access doesn’t exist. Let's guide you back.</p>
+				</div>
+			{% elif module.error_code is equalto '500' %}
+				<h1 class="error__title">
+					Error 500: Sorry, unexpected error!
+				</h1>
+				<div class="error__description">
+					<p>We are facing internal server error. Our experts are trying to fix the problem. Please try again or wait for sometime.</p>
+				</div>
+			{% endif %}
+			<div class="error__cta-wrapper">
+				<a href="{{ content.absoluteUrl }}" class="error__cta btn btn--primary-large">
+					Back to Homepage
+				</a>
+			</div>
+		</div>
+	</div>
+</section>

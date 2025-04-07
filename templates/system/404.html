@@ -1,8 +1,8 @@
 <!--
-  templateType: error_page
-  isAvailableForNewContent: true
-  label: Boilerplate - 404 error
-  screenshotPath: ../../images/template-previews/404.png
+templateType: error_page
+isAvailableForNewContent: true
+label: Celus Carrers - 404 error
+screenshotPath: ../../images/template-previews/404.png
 -->
 {% set template_css = "../../css/templates/system.css" %}
 {% extends "../layouts/base.html" %}
@@ -10,25 +10,9 @@
 {% set pageTitle = "Error 404 | Page not found" %}
 
 {% block body %}
-<section class="content-wrapper">
-  <div class="error-page" data-error="404">
-    {% module "content"
-      path="@hubspot/rich_text",
-      html="<h1>Page not found.</h1>"
-    %}
-    {% module "button"
-      path="../../modules/button",
-      button_text="Go Home"
-      link={
-        "url":
-          {
-            "type": "EXTERNAL",
-            "href": "/"
-          },
-          "open_in_new_tab": false,
-          "no_follow": false
-      }
-    %}
-  </div>
-</section>
+	{% module "module_17440357007171" 
+		path="/celus/themes/hr-website/modules/error-page", 
+		label="error-page",
+		error_code="404"
+	%}
 {% endblock body %}
